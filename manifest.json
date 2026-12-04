@@ -1,7 +1,7 @@
 {
-  "name": "Nüve Atelier",
-  "short_name": "Nüve Atelier",
-  "description": "Nüve Atelier: İstanbul Karaköy'de geri dönüştürülmüş altından minimal çizgide el yapımı alyans, tektaş ve küpe; atölye randevuyla. Demo site, içerik kurgusaldır.",
+  "name": "Cevdet Mücevherat",
+  "short_name": "Cevdet Mücev",
+  "description": "Cevdet Mücevherat: İstanbul Karaköy'de geri dönüştürülmüş altından minimal çizgide el yapımı alyans, tektaş ve küpe; atölye randevuyla. Demo site, içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

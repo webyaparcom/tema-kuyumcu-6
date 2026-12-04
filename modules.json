@@ -1541,9 +1541,9 @@
           "ar": "خطوط وُلدت من سلك ذهبي واحد"
         },
         "metin": {
-          "tr": "Nüve Atelier; geri dönüştürülmüş altından, minimal çizgide alyans, tektaş ve küpeleri Karaköy'deki atölyesinde elde üretir. Her parça ayar damgası ve gram bilgisiyle teslim edilir. Demo site: atölye, seri ve ürünler kurgusaldır; görseller temsilîdir.",
-          "en": "Nuve Atelier hand-makes wedding bands, solitaires and earrings in a minimal line from recycled gold in its Karakoy atelier. Every piece is delivered with its karat hallmark and weight. Demo site: the atelier, series and products are fictional; images are representative.",
-          "ar": "يصنع Nüve Atelier يدويًا الدبل والسوليتير والأقراط بخط بسيط من ذهب معاد تدويره في مشغله في كاراكوي. تُسلَّم كل قطعة مع دمغة العيار والوزن. موقع تجريبي: المشغل والسلسلة والمنتجات افتراضية، والصور تمثيلية."
+          "tr": "Cevdet Mücevherat; geri dönüştürülmüş altından, minimal çizgide alyans, tektaş ve küpeleri Karaköy'deki atölyesinde elde üretir. Her parça ayar damgası ve gram bilgisiyle teslim edilir. Demo site: atölye, seri ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "Cevdet Mücevherat hand-makes wedding bands, solitaires and earrings in a minimal line from recycled gold in its Karakoy atelier. Every piece is delivered with its karat hallmark and weight. Demo site: the atelier, series and products are fictional; images are representative.",
+          "ar": "يصنع Cevdet Mücevherat يدويًا الدبل والسوليتير والأقراط بخط بسيط من ذهب معاد تدويره في مشغله في كاراكوي. تُسلَّم كل قطعة مع دمغة العيار والوزن. موقع تجريبي: المشغل والسلسلة والمنتجات افتراضية، والصور تمثيلية."
         },
         "img": "kuyumcu-urun-yuzuk-2.webp",
         "img2": "kuyumcu-yuzuk-olcusu.webp",
@@ -2689,9 +2689,9 @@
         "haritaUrl": "",
         "haritaGomme": "",
         "waMesaj": {
-          "tr": "Merhaba, Nüve Atelier'de randevu almak istiyorum.",
-          "en": "Hello, I would like to book a visit at Nüve Atelier.",
-          "ar": "مرحبًا، أودّ حجز موعد في Nüve Atelier."
+          "tr": "Merhaba, Cevdet Mücevherat'de randevu almak istiyorum.",
+          "en": "Hello, I would like to book a visit at Cevdet Mücevherat.",
+          "ar": "مرحبًا، أودّ حجز موعد في Cevdet Mücevherat."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "text": "var(--mx-site-text, #111318)",
@@ -2792,9 +2792,9 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Nüve Atelier: Karaköy'de geri dönüştürülmüş altından minimal çizgide el yapımı alyans, tektaş ve küpe. Demo site: atölye, seri ve ürünler kurgusaldır; görseller temsilîdir.",
-          "en": "Nuve Atelier: handmade wedding bands, solitaires and earrings in a minimal line from recycled gold in Karakoy. Demo site: the atelier, series and products are fictional; images are representative.",
-          "ar": "Nüve Atelier: دبل وسوليتير وأقراط مصنوعة يدويًا بخط بسيط من ذهب معاد تدويره في كاراكوي. موقع تجريبي: المشغل والسلسلة والمنتجات افتراضية، والصور تمثيلية."
+          "tr": "Cevdet Mücevherat: Karaköy'de geri dönüştürülmüş altından minimal çizgide el yapımı alyans, tektaş ve küpe. Demo site: atölye, seri ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "Cevdet Mücevherat: handmade wedding bands, solitaires and earrings in a minimal line from recycled gold in Karakoy. Demo site: the atelier, series and products are fictional; images are representative.",
+          "ar": "Cevdet Mücevherat: دبل وسوليتير وأقراط مصنوعة يدويًا بخط بسيط من ذهب معاد تدويره في كاراكوي. موقع تجريبي: المشغل والسلسلة والمنتجات افتراضية، والصور تمثيلية."
         },
         "tel": "+90 212 555 36 36",
         "eposta": "atolye@nuveatelier.example",
