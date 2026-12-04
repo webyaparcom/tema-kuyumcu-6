@@ -1,0 +1,63 @@
+{
+  "order": false,
+  "user": false,
+  "description": {
+    "tr": "Nüve Atelier: İstanbul Karaköy'de geri dönüştürülmüş altından minimal çizgide el yapımı alyans, tektaş ve küpe; atölye randevuyla. Demo site, içerik kurgusaldır.",
+    "en": "Nuve Atelier: handmade wedding bands, solitaires and earrings in a minimal line from recycled gold in Karakoy, Istanbul; atelier by appointment. Demo site, fictional content.",
+    "ar": "Nüve Atelier: دبل وسوليتير وأقراط مصنوعة يدويًا بخط بسيط من ذهب معاد تدويره في كاراكوي بإسطنبول؛ المشغل بموعد مسبق. موقع تجريبي ومحتوى افتراضي."
+  },
+  "keyword": {
+    "tr": "el yapımı alyans, minimal mücevher, Karaköy kuyumcu, tektaş, kuyumcu randevu",
+    "en": "handmade wedding band, minimal jewellery, Karakoy jeweller, solitaire, jeweller appointment",
+    "ar": "دبلة يدوية، مجوهرات بسيطة، صائغ كاراكوي، سوليتير، موعد صائغ"
+  },
+  "category": "Kurumsal",
+  "name": "Nüve Atelier",
+  "domain": "kuyumcu-6.webyapar.com",
+  "langs": {
+    "tr": true,
+    "en": true,
+    "ar": true,
+    "de": false,
+    "ru": false,
+    "es": false,
+    "fr": false,
+    "it": false,
+    "ja": false,
+    "zh": false,
+    "ko": false,
+    "pt": false
+  },
+  "logo": "logo.png",
+  "multi": false,
+  "publishMode": "static",
+  "font": {
+    "heading": "fraunces",
+    "body": "nunito",
+    "ar": {
+      "heading": "rubik",
+      "body": "rubik"
+    }
+  },
+  "colorScheme": "auto",
+  "theme_color": "#93564A",
+  "seo": {
+    "noindex": true
+  },
+  "cssTokens": {
+    "--mx-radius-sm": "0px",
+    "--mx-radius-md": "2px",
+    "--mx-radius-lg": "4px",
+    "--mx-radius-xl": "4px"
+  },
+  "icon": "icon.png",
+  "phone": "+90 212 555 36 36",
+  "email": "atolye@nuveatelier.example",
+  "address": {
+    "tr": "Kemankeş Caddesi No: 17, Karaköy, Beyoğlu / İstanbul (kurgusal adres)",
+    "en": "17 Kemankes Street, Karakoy, Beyoglu / Istanbul (fictional address)",
+    "ar": "شارع كمانكش رقم 17، كاراكوي، بيوغلو / إسطنبول (عنوان افتراضي)"
+  },
+  "city": "İstanbul",
+  "country": "TR"
+}

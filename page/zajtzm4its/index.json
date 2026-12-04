@@ -1,0 +1,40 @@
+{
+  "id": "zajtzm4its",
+  "name": {
+    "tr": "Hizmetler",
+    "en": "Services",
+    "ar": "خدماتنا"
+  },
+  "description": {
+    "tr": "Alyans tasarım seansı, tektaş seçimi, ölçü ve kazıma, yıllık temizlik ve kontrol.",
+    "en": "Wedding band design session, solitaire selection, sizing and engraving, annual cleaning and check.",
+    "ar": "جلسة تصميم الدبل واختيار السوليتير والمقاس والنقش والتنظيف والفحص السنوي."
+  },
+  "keyword": {
+    "tr": "alyans tasarımı, yüzük ölçüsü, isim kazıma",
+    "en": "wedding band design, ring sizing, name engraving",
+    "ar": "تصميم الدبل، مقاس الخاتم، نقش الاسم"
+  },
+  "path": "hizmetler",
+  "icon": "handyman",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "s5mmgi",
+      "pyy9f3"
+    ],
+    "footer": []
+  },
+  "index": 2,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Hizmetler",
+    "en": "Services",
+    "ar": "خدماتنا"
+  },
+  "date": "2026-12-03T14:38:48.122Z",
+  "update": "2026-12-03T21:50:59.527Z"
+}

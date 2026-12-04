@@ -1,0 +1,46 @@
+{
+  "id": "misyon",
+  "name": {
+    "tr": "Misyon",
+    "en": "Mission",
+    "ar": "المهمة"
+  },
+  "description": {
+    "tr": "Misyonumuz",
+    "en": "Our mission",
+    "ar": "مهمتنا"
+  },
+  "keyword": {
+    "tr": "Misyon",
+    "en": "mission, our mission, corporate responsibility",
+    "ar": "الرسالة, رسالتنا, المسؤولية المؤسسية"
+  },
+  "path": "misyon",
+  "icon": "flag",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [],
+    "footer": []
+  },
+  "index": 0,
+  "url": "",
+  "text": {
+    "tr": "<h2>Misyonumuz</h2>\n<p>Az parçayla, doğru malzemeyle ve tek çizgiyle; her takıyı ayar ve gram bilgisiyle şeffaf teslim etmek.</p>",
+    "en": "<h2>Our mission</h2>\n<p>Few pieces, the right material and a single line; delivering every piece transparently with its karat and weight.</p>",
+    "ar": "<h2>مهمتنا</h2>\n<p>قطع قليلة ومادة صحيحة وخط واحد؛ وتسليم كل قطعة بشفافية مع عيارها ووزنها.</p>"
+  },
+  "title": {
+    "tr": "Misyon",
+    "en": "Mission",
+    "ar": "المهمة"
+  },
+  "date": "2026-12-03T14:38:47.969Z",
+  "update": "2026-12-03T21:50:59.545Z",
+  "sablonIzi": "a8a6ac234dced5af",
+  "sablonIziDil": {
+    "en": "3f5f6c628dec679f",
+    "ar": "c861990d3945ecd7"
+  }
+}

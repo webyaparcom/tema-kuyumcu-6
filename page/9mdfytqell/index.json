@@ -1,0 +1,39 @@
+{
+  "id": "9mdfytqell",
+  "name": {
+    "tr": "Randevu",
+    "en": "Book a Visit",
+    "ar": "احجز زيارة"
+  },
+  "description": {
+    "tr": "Karaköy atölyesi için iki adımlı randevu formu: hizmet, gün ve saat; WhatsApp ile teyit.",
+    "en": "Two-step booking form for the Karakoy atelier: service, day and time; confirmed via WhatsApp.",
+    "ar": "نموذج حجز بخطوتين لمشغل كاراكوي: الخدمة واليوم والساعة؛ مع تأكيد عبر واتساب."
+  },
+  "keyword": {
+    "tr": "kuyumcu randevu, alyans randevusu, atölye ziyareti",
+    "en": "jeweller appointment, wedding band appointment, atelier visit",
+    "ar": "موعد صائغ، موعد الدبل، زيارة المشغل"
+  },
+  "path": "randevu",
+  "icon": "event",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "pyy9f3"
+    ],
+    "footer": []
+  },
+  "index": 4,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Randevu",
+    "en": "Book a Visit",
+    "ar": "احجز زيارة"
+  },
+  "date": "2026-12-03T14:38:48.137Z",
+  "update": "2026-12-03T21:50:59.534Z"
+}
