@@ -364,7 +364,11 @@
   .b0002-kv-chip { min-height: 44px; padding: 8px 16px; border: 1px solid var(--kv-border); border-radius: 999px; background: var(--kv-bg); color: var(--kv-text); font: inherit; font-weight: 600; cursor: pointer; }
   .b0002-kv-chip[aria-pressed="true"] { background: var(--kv-accent); color: var(--kv-on-accent); border-color: var(--kv-accent); }
   .b0002-kv-count { margin: 0; color: var(--kv-muted); font-size: 14px; }
-  .b0002-kv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+  
+  .b0002-kv-grid { --kv-gap: 20px; --kv-cols: var(--kv-c4, 4); display: flex; flex-wrap: wrap; justify-content: center; gap: var(--kv-gap); margin: 0; padding: 0; list-style: none; }
+  .b0002-kv-card { flex: 0 0 calc((100% - (var(--kv-cols) - 1) * var(--kv-gap)) / var(--kv-cols)); min-width: 0; }
+  .b0002-kv-card[hidden] { display: none; }
+  @media (max-width: 1024px) { .b0002-kv-grid { --kv-cols: var(--kv-c3, 3); } }
   .b0002-kv-card article { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--kv-border); border-radius: 16px; overflow: hidden; background: var(--kv-surface); color: var(--kv-text); transition: transform 0.25s ease, box-shadow 0.25s ease; }
   .b0002-kv-card article:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1); }
   .b0002-kv-media { aspect-ratio: 1 / 1; background: var(--kv-surface2); }
@@ -385,7 +389,7 @@
   .b0002-kv-sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .b0002-kv-empty { margin: 16px 0 0; padding: 14px; border: 1px dashed var(--kv-border); border-radius: 12px; }
   .b0002-kv :is(button, a):focus-visible { outline: 2px solid var(--kv-accent); outline-offset: 2px; }
-  @media (max-width: 640px) { .b0002-kv { padding: 40px 14px; } .b0002-kv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .b0002-kv-body { padding: 12px; } }
+  @media (max-width: 640px) { .b0002-kv { padding: 40px 14px; } .b0002-kv-grid { --kv-gap: 12px; --kv-cols: var(--kv-c2, 2); } .b0002-kv-body { padding: 12px; } }
   @media (prefers-reduced-motion: reduce) { .b0002-kv *, .b0002-kv { animation: none !important; transition: none !important; } .b0002-kv-card article:hover { transform: none; } }
 
 
