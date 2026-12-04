@@ -1,0 +1,39 @@
+{
+  "id": "v4xp1qahm2",
+  "name": {
+    "tr": "Galeri",
+    "en": "Gallery",
+    "ar": "المعرض"
+  },
+  "description": {
+    "tr": "Atölye ve seri görselleri (temsilî).",
+    "en": "Atelier and series images (representative).",
+    "ar": "صور المشغل والسلسلة (تمثيلية)."
+  },
+  "keyword": {
+    "tr": "mücevher galeri, el yapımı takı",
+    "en": "jewellery gallery, handmade jewellery",
+    "ar": "معرض المجوهرات، مجوهرات يدوية"
+  },
+  "path": "galeri",
+  "icon": "photo_library",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "gh4h64"
+    ],
+    "footer": []
+  },
+  "index": 3,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Galeri",
+    "en": "Gallery",
+    "ar": "المعرض"
+  },
+  "date": "2026-12-03T14:38:48.129Z",
+  "update": "2026-12-03T21:50:59.530Z"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Kuyum Koleksiyon Vitrini",
+  "description": "Kuyumcu koleksiyon vitrini: ürün kartında görsel, ad, koleksiyon/kategori, ayar, gram, taş bilgisi ve işçilik notu ayrı satırlarda (dl) verilir; fiyat GÖSTERİLMEZ — «Fiyat için danışın» bağlantısı (altın fiyatı anlık değiştiği için). Kategori çipleri (aria-pressed) ile istemci süzgeci; JS kapalıyken tüm kartlar görünür. Görsel yoksa simge yer tutucu. Veri desing.cats[] + data.items[{name,cat,ayar,gram,tas,iscilik,img,url}].",
+  "version": "1.0.0",
+  "icon": "diamond",
+  "category": "page-list",
+  "tags": ["kuyumcu", "koleksiyon", "mücevher", "ayar", "gram", "vitrin"],
+  "desing": {
+    "max": "1240px",
+    "ctaUrl": "iletisim",
+    "title": { "tr": "Koleksiyonlarımız", "en": "Our Collections", "ar": "مجموعاتنا" },
+    "description": {
+      "tr": "Her parçanın ayarı, gramı ve taş bilgisi kartında yer alır. Güncel fiyat altın kuruna göre değiştiğinden mağazamızdan teyit edin.",
+      "en": "Each piece shows its karat, weight and stone details. Prices follow the gold rate, so please confirm the current price with our store.",
+      "ar": "تعرض بطاقة كل قطعة العيار والوزن وتفاصيل الحجر. تتغير الأسعار مع سعر الذهب، لذا يُرجى تأكيد السعر الحالي مع متجرنا."
+    },
+    "filterLabel": { "tr": "Kategoriye göre süz", "en": "Filter by category", "ar": "التصفية حسب الفئة" },
+    "allLabel": { "tr": "Tümü", "en": "All", "ar": "الكل" },
+    "ayarLabel": { "tr": "Ayar", "en": "Karat", "ar": "العيار" },
+    "gramLabel": { "tr": "Gram", "en": "Weight", "ar": "الوزن" },
+    "tasLabel": { "tr": "Taş", "en": "Stone", "ar": "الحجر" },
+    "iscilikLabel": { "tr": "İşçilik", "en": "Workmanship", "ar": "المصنعية" },
+    "ayarFmt": { "tr": "{n} ayar", "en": "{n}K", "ar": "عيار {n}" },
+    "gramFmt": { "tr": "{n} gr", "en": "{n} g", "ar": "{n} غ" },
+    "ctaText": { "tr": "Fiyat için danışın", "en": "Ask for price", "ar": "استفسر عن السعر" },
+    "detailText": { "tr": "Ürünü incele", "en": "View piece", "ar": "عرض القطعة" },
+    "countFmt": { "tr": "{n} ürün", "en": "{n} pieces", "ar": "عدد القطع: {n}" },
+    "emptyText": { "tr": "Bu kategoride ürün yok.", "en": "No pieces in this category.", "ar": "لا توجد قطع في هذه الفئة." },
+    "sampleNote": { "tr": "Örnek kartlardır: ayar, gram ve taş bilgisini kendi ürünlerinizden girin.", "en": "Sample cards: enter karat, weight and stone details from your own pieces.", "ar": "بطاقات تجريبية: أدخل العيار والوزن وتفاصيل الحجر من قطعك." },
+    "cats": [
+      { "key": "yuzuk", "name": { "tr": "Yüzük", "en": "Rings", "ar": "خواتم" } },
+      { "key": "kolye", "name": { "tr": "Kolye", "en": "Necklaces", "ar": "قلادات" } },
+      { "key": "bilezik", "name": { "tr": "Bilezik", "en": "Bangles", "ar": "أساور" } },
+      { "key": "kupe", "name": { "tr": "Küpe", "en": "Earrings", "ar": "أقراط" } }
+    ]
+  },
+  "data": {
+    "ornek": true,
+    "items": [
+      { "name": { "tr": "Tektaş yüzük", "en": "Solitaire ring", "ar": "خاتم بحجر واحد" }, "cat": "yuzuk", "ayar": 14, "gram": 2.4, "tas": { "tr": "Pırlanta (sertifikalı)", "en": "Diamond (certified)", "ar": "ألماس (بشهادة)" }, "iscilik": { "tr": "El işçiliği tırnak montür", "en": "Hand-set prong mount", "ar": "تركيب مخالب يدوي" }, "img": "", "url": "" },
+      { "name": { "tr": "Burgu bilezik", "en": "Twisted bangle", "ar": "سوار مجدول" }, "cat": "bilezik", "ayar": 22, "gram": 10, "tas": "", "iscilik": { "tr": "Makine burgu, el cilası", "en": "Machine twist, hand polish", "ar": "جدل آلي وتلميع يدوي" }, "img": "", "url": "" },
+      { "name": { "tr": "İnce zincir kolye", "en": "Fine chain necklace", "ar": "قلادة سلسلة رفيعة" }, "cat": "kolye", "ayar": 14, "gram": 3.1, "tas": "", "iscilik": "", "img": "", "url": "" },
+      { "name": { "tr": "Halka küpe", "en": "Hoop earrings", "ar": "أقراط حلقية" }, "cat": "kupe", "ayar": 18, "gram": 2, "tas": "", "iscilik": "", "img": "", "url": "" }
+    ]
+  },
+  "veri": {
+    "statik": true,
+    "dinamik": false,
+    "kaynak": "desing.cats + data.items"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "header": [
+    "k8db01",
+    "9kfr4p"
+  ],
+  "body": [
+    "xkh95e",
+    "9xsc0s",
+    "2l39jp",
+    "a905ni",
+    "pyy9f3"
+  ],
+  "footer": [
+    "yittcf",
+    "a3fjj9"
+  ],
+  "headerdefault": [
+    "k8db01",
+    "9kfr4p"
+  ],
+  "bodydefault": [],
+  "footerdefault": [
+    "yittcf",
+    "a3fjj9"
+  ],
+  "headtop": "",
+  "headbottom": "",
+  "colors": {
+    "lite": [
+      {
+        "name": "--color1--",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "--color2--",
+        "value": "#F1EEE9"
+      },
+      {
+        "name": "--bg--",
+        "value": "#FAF9F7"
+      },
+      {
+        "name": "--text--",
+        "value": "#1B1B1B"
+      },
+      {
+        "name": "--button--",
+        "value": "#93564A"
+      },
+      {
+        "name": "--buttonText--",
+        "value": "#FFFFFF"
+      }
+    ],
+    "dark": [
+      {
+        "name": "--color1--",
+        "value": "#1B1F27"
+      },
+      {
+        "name": "--color2--",
+        "value": "#20242C"
+      },
+      {
+        "name": "--bg--",
+        "value": "#141312"
+      },
+      {
+        "name": "--text--",
+        "value": "#EFEBE6"
+      },
+      {
+        "name": "--button--",
+        "value": "#D69A8B"
+      },
+      {
+        "name": "--buttonText--",
+        "value": "#141312"
+      }
+    ]
+  }
+}

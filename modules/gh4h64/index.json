@@ -1,0 +1,180 @@
+{
+  "name": {
+    "tr": "Galeri — Hizalı Satırlar",
+    "en": "Gallery — Justified Rows",
+    "ar": "معرض — صفوف مضبوطة"
+  },
+  "description": "Hizalı (justified) satır galerisi: her satır aynı yükseklikte, görseller kendi en-boy oranlarıyla satırı tam doldurur (flex-grow = w/h). Tıklayınca yerel <dialog> lightbox: önceki/sonraki, sayaç, başlık, Esc ve ok tuşları, kapanınca odak geri döner. Görselsiz öğe nötr yer tutucu. Veri galeri-masonry ile aynı: data[] = [{img, thumb?, title{}, alt{}, w, h}].",
+  "path": "galeri-masonry-2",
+  "local": "body",
+  "category": "galeri",
+  "subCategory": "hizali-satir",
+  "version": "1.0.0",
+  "update": "2026-11-01",
+  "icon": "view_comfy",
+  "tags": [
+    "galeri",
+    "justified",
+    "lightbox",
+    "gallery",
+    "ar"
+  ],
+  "veri": {
+    "statik": true,
+    "dinamik": false,
+    "kaynak": "desing + data[]"
+  },
+  "desing": {
+    "max": "1280px",
+    "bgcolor": "var(--mx-site-bg, #ffffff)",
+    "textcolor": "var(--mx-site-text, #1b1b1b)",
+    "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+    "surface": "var(--mx-site-surface, #f6f6f4)",
+    "surface2": "var(--mx-site-surface-2, #ececea)",
+    "accent": "var(--mx-site-primary, #2563eb)",
+    "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+    "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
+    "radius": "6px",
+    "rowHeight": "240px",
+    "gap": "8px",
+    "onimage": "#ffffff",
+    "scrim": "rgba(0, 0, 0, 0.88)",
+    "title": {
+      "tr": "Galeri",
+      "en": "Gallery",
+      "ar": "المعرض"
+    },
+    "description": {
+      "tr": "Kısa açıklama",
+      "en": "Short description",
+      "ar": "وصف قصير"
+    },
+    "emptyText": {
+      "tr": "Henüz gösterilecek görsel yok.",
+      "en": "There are no images to show yet.",
+      "ar": "لا توجد صور لعرضها بعد."
+    },
+    "dialogLabel": {
+      "tr": "Görsel görüntüleyici",
+      "en": "Image viewer",
+      "ar": "عارض الصور"
+    },
+    "closeLabel": {
+      "tr": "Kapat",
+      "en": "Close",
+      "ar": "إغلاق"
+    },
+    "prevLabel": {
+      "tr": "Önceki görsel",
+      "en": "Previous image",
+      "ar": "الصورة السابقة"
+    },
+    "nextLabel": {
+      "tr": "Sonraki görsel",
+      "en": "Next image",
+      "ar": "الصورة التالية"
+    },
+    "openLabel": {
+      "tr": "Büyüt",
+      "en": "Enlarge",
+      "ar": "تكبير"
+    },
+    "counter": {
+      "tr": "{i} / {n}",
+      "en": "{i} / {n}",
+      "ar": "{i} من {n}"
+    }
+  },
+  "data": [
+    {
+      "img": "",
+      "w": 1200,
+      "h": 800,
+      "title": {
+        "tr": "Görsel başlığı",
+        "en": "Image title",
+        "ar": "عنوان الصورة"
+      },
+      "alt": {
+        "tr": "Görsel açıklaması",
+        "en": "Image description",
+        "ar": "وصف الصورة"
+      }
+    },
+    {
+      "img": "",
+      "w": 800,
+      "h": 1000,
+      "title": {
+        "tr": "Görsel başlığı",
+        "en": "Image title",
+        "ar": "عنوان الصورة"
+      },
+      "alt": {
+        "tr": "Görsel açıklaması",
+        "en": "Image description",
+        "ar": "وصف الصورة"
+      }
+    },
+    {
+      "img": "",
+      "w": 1000,
+      "h": 1000,
+      "title": {
+        "tr": "Görsel başlığı",
+        "en": "Image title",
+        "ar": "عنوان الصورة"
+      },
+      "alt": {
+        "tr": "Görsel açıklaması",
+        "en": "Image description",
+        "ar": "وصف الصورة"
+      }
+    },
+    {
+      "img": "",
+      "w": 1200,
+      "h": 800,
+      "title": {
+        "tr": "Görsel başlığı",
+        "en": "Image title",
+        "ar": "عنوان الصورة"
+      },
+      "alt": {
+        "tr": "Görsel açıklaması",
+        "en": "Image description",
+        "ar": "وصف الصورة"
+      }
+    },
+    {
+      "img": "",
+      "w": 800,
+      "h": 1000,
+      "title": {
+        "tr": "Görsel başlığı",
+        "en": "Image title",
+        "ar": "عنوان الصورة"
+      },
+      "alt": {
+        "tr": "Görsel açıklaması",
+        "en": "Image description",
+        "ar": "وصف الصورة"
+      }
+    },
+    {
+      "img": "",
+      "w": 1600,
+      "h": 900,
+      "title": {
+        "tr": "Görsel başlığı",
+        "en": "Image title",
+        "ar": "عنوان الصورة"
+      },
+      "alt": {
+        "tr": "Görsel açıklaması",
+        "en": "Image description",
+        "ar": "وصف الصورة"
+      }
+    }
+  ]
+}

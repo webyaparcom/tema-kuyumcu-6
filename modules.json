@@ -1,0 +1,2933 @@
+{
+  "data": [
+    {
+      "name": "Demo Bandı",
+      "path": "demo-bandi",
+      "local": "header",
+      "category": "demo",
+      "id": "k8db01",
+      "desing": {
+        "tone": "info",
+        "bandBg": "",
+        "bandFg": "",
+        "ctaHref": "https://webyapar.com/temalar",
+        "ariaLabel": {
+          "tr": "Demo site uyarısı",
+          "en": "Demo site notice",
+          "ar": "تنبيه الموقع التجريبي"
+        },
+        "text": {
+          "tr": "Bu bir demo sitedir — içerik kurgusaldır, ödeme alınmaz",
+          "en": "This is a demo site — the content is fictional and no payment is taken",
+          "ar": "هذا موقع تجريبي — المحتوى افتراضي ولا يتم تحصيل أي مدفوعات"
+        },
+        "ctaText": {
+          "tr": "Bu temayı iste",
+          "en": "Get this theme",
+          "ar": "اطلب هذا القالب"
+        },
+        "newTabText": {
+          "tr": "(yeni sekmede açılır)",
+          "en": "(opens in a new tab)",
+          "ar": "(يفتح في علامة تبويب جديدة)"
+        },
+        "girisHref": "",
+        "girisText": {
+          "tr": "Üye Girişi",
+          "en": "Login",
+          "ar": "تسجيل الدخول"
+        },
+        "hataBildir": "https://webyapar.com/api/portal/tema-hata.js"
+      },
+      "version": "1.0.0",
+      "icon": "info",
+      "index": 0
+    },
+    {
+      "name": "Menü 4",
+      "path": "menu-4",
+      "local": "header",
+      "category": "menu",
+      "id": "k8mn01",
+      "desing": {
+        "logo": "logo.png",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "height": "84px",
+        "background-color": "var(--mx-site-bg, #ffffff)",
+        "menubg": "",
+        "menutext": "#fff",
+        "menuhoverbg": "rgba(255,255,255,.18)"
+      },
+      "version": "1.0.0",
+      "icon": "menu",
+      "index": 1
+    },
+    {
+      "name": "Hero 2 (Ortalanmış)",
+      "path": "hero-2",
+      "local": "body",
+      "category": "hero",
+      "id": "k8hr01",
+      "desing": {
+        "max": "1200px",
+        "gradient": "linear-gradient(135deg, color-mix(in srgb, var(--mx-site-primary, #2563eb) 42%, #000), color-mix(in srgb, var(--mx-site-primary, #2563eb) 24%, #000))",
+        "glow1": "rgba(255,255,255,.16)",
+        "glow2": "rgba(255,255,255,.1)",
+        "btnbg": "var(--mx-site-surface, #ffffff)",
+        "btncolor": "var(--mx-site-text, #1b1b1b)",
+        "badge": {
+          "tr": "Emlak",
+          "en": "Real estate",
+          "ar": "عقارات"
+        },
+        "title": {
+          "tr": "Hayalinizdeki yeri birlikte bulalım",
+          "en": "Let's find your dream home together",
+          "ar": "لنجد معًا المكان الذي تحلم به"
+        },
+        "description": {
+          "tr": "Satılık ve kiralık seçkin portföy, şeffaf süreç, her ilanda yetki belgesi numarası.",
+          "en": "A curated sale and rental portfolio, a transparent process, a permit number on every listing.",
+          "ar": "محفظة مختارة للبيع والإيجار وعملية شفافة ورقم ترخيص في كل إعلان."
+        },
+        "btn1Text": {
+          "tr": "İlanları gör",
+          "en": "Browse listings",
+          "ar": "تصفح الإعلانات"
+        },
+        "btn1Url": "ilanlar",
+        "btn2Text": {
+          "tr": "Değerleme",
+          "en": "Valuation",
+          "ar": "التقييم"
+        },
+        "btn2Url": "iletisim"
+      },
+      "version": "1.0.0",
+      "icon": "hero",
+      "index": 2
+    },
+    {
+      "name": "İlan Filtre (Emlak İlan Listesi)",
+      "path": "ilan-filtre",
+      "local": "body",
+      "category": "page-list",
+      "id": "k8il01",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #ffffff)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "pageSize": 6,
+        "sort": "date",
+        "urlState": true,
+        "title": {
+          "tr": "Emlak İlanları",
+          "en": "Property Listings",
+          "ar": "إعلانات العقارات"
+        },
+        "subtitle": {
+          "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
+          "en": "Filter, sort and compare properties for sale and for rent.",
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+        },
+        "searchLabel": {
+          "tr": "İlan ara",
+          "en": "Search listings",
+          "ar": "ابحث في الإعلانات"
+        },
+        "searchPlaceholder": {
+          "tr": "Semt veya ilan başlığı…",
+          "en": "District or listing title…",
+          "ar": "الحي أو عنوان الإعلان…"
+        },
+        "dealGroupLabel": {
+          "tr": "İşlem türü",
+          "en": "Deal type",
+          "ar": "نوع الصفقة"
+        },
+        "dealAll": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "dealSale": {
+          "tr": "Satılık",
+          "en": "For sale",
+          "ar": "للبيع"
+        },
+        "dealRent": {
+          "tr": "Kiralık",
+          "en": "For rent",
+          "ar": "للإيجار"
+        },
+        "filtersTitle": {
+          "tr": "Filtreler",
+          "en": "Filters",
+          "ar": "التصفية"
+        },
+        "typeTitle": {
+          "tr": "Emlak türü",
+          "en": "Property type",
+          "ar": "نوع العقار"
+        },
+        "roomsTitle": {
+          "tr": "Oda sayısı",
+          "en": "Rooms",
+          "ar": "عدد الغرف"
+        },
+        "m2Title": {
+          "tr": "Alan (m²)",
+          "en": "Area (m²)",
+          "ar": "المساحة (م²)"
+        },
+        "priceTitle": {
+          "tr": "Fiyat",
+          "en": "Price",
+          "ar": "السعر"
+        },
+        "districtTitle": {
+          "tr": "Semt",
+          "en": "District",
+          "ar": "الحي"
+        },
+        "districtAll": {
+          "tr": "Tüm semtler",
+          "en": "All districts",
+          "ar": "كل الأحياء"
+        },
+        "minLabel": {
+          "tr": "En az",
+          "en": "Min",
+          "ar": "الحد الأدنى"
+        },
+        "maxLabel": {
+          "tr": "En çok",
+          "en": "Max",
+          "ar": "الحد الأقصى"
+        },
+        "m2Unit": {
+          "tr": "m²",
+          "en": "m²",
+          "ar": "م²"
+        },
+        "sortLabel": {
+          "tr": "Sırala",
+          "en": "Sort by",
+          "ar": "ترتيب حسب"
+        },
+        "sortDate": {
+          "tr": "En yeni",
+          "en": "Newest",
+          "ar": "الأحدث"
+        },
+        "sortPrice": {
+          "tr": "Fiyat: düşükten yükseğe",
+          "en": "Price: low to high",
+          "ar": "السعر: من الأقل إلى الأعلى"
+        },
+        "sortPriceDesc": {
+          "tr": "Fiyat: yüksekten düşüğe",
+          "en": "Price: high to low",
+          "ar": "السعر: من الأعلى إلى الأقل"
+        },
+        "sortM2": {
+          "tr": "Alan: büyükten küçüğe",
+          "en": "Area: large to small",
+          "ar": "المساحة: من الأكبر إلى الأصغر"
+        },
+        "sortM2Asc": {
+          "tr": "Alan: küçükten büyüğe",
+          "en": "Area: small to large",
+          "ar": "المساحة: من الأصغر إلى الأكبر"
+        },
+        "resetFilters": {
+          "tr": "Filtreleri temizle",
+          "en": "Clear filters",
+          "ar": "مسح عوامل التصفية"
+        },
+        "resultCount": {
+          "tr": {
+            "one": "{n} ilan bulundu",
+            "other": "{n} ilan bulundu"
+          },
+          "en": {
+            "one": "{n} listing found",
+            "other": "{n} listings found"
+          },
+          "ar": {
+            "zero": "لم يتم العثور على إعلانات",
+            "one": "تم العثور على إعلان واحد",
+            "two": "تم العثور على إعلانين",
+            "few": "تم العثور على {n} إعلانات",
+            "many": "تم العثور على {n} إعلانًا",
+            "other": "تم العثور على {n} إعلان"
+          }
+        },
+        "photoCount": {
+          "tr": {
+            "one": "{n} fotoğraf",
+            "other": "{n} fotoğraf"
+          },
+          "en": {
+            "one": "{n} photo",
+            "other": "{n} photos"
+          },
+          "ar": {
+            "one": "صورة واحدة",
+            "two": "صورتان",
+            "few": "{n} صور",
+            "many": "{n} صورة",
+            "other": "{n} صورة"
+          }
+        },
+        "noResultTitle": {
+          "tr": "Sonuç bulunamadı",
+          "en": "No results found",
+          "ar": "لم يتم العثور على نتائج"
+        },
+        "noResultText": {
+          "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
+          "en": "Try loosening or clearing your filters.",
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+        },
+        "pagesLabel": {
+          "tr": "Sayfalama",
+          "en": "Pagination",
+          "ar": "التنقل بين الصفحات"
+        },
+        "prevPage": {
+          "tr": "Önceki sayfa",
+          "en": "Previous page",
+          "ar": "الصفحة السابقة"
+        },
+        "nextPage": {
+          "tr": "Sonraki sayfa",
+          "en": "Next page",
+          "ar": "الصفحة التالية"
+        },
+        "pageN": {
+          "tr": "Sayfa {n}",
+          "en": "Page {n}",
+          "ar": "الصفحة {n}"
+        },
+        "permitLabel": {
+          "tr": "Yetki belgesi no",
+          "en": "Authorization certificate no.",
+          "ar": "رقم شهادة التفويض"
+        },
+        "permitDemo": {
+          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
+          "en": "Authorization no.: sample listing (DEMO)",
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+        },
+        "perMonth": {
+          "tr": "/ ay",
+          "en": "/ month",
+          "ar": "/ شهريًا"
+        },
+        "details": {
+          "tr": "İlan detayı",
+          "en": "View listing",
+          "ar": "تفاصيل الإعلان"
+        },
+        "dateLabel": {
+          "tr": "İlan tarihi",
+          "en": "Listed on",
+          "ar": "تاريخ الإعلان"
+        },
+        "demoNote": {
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
+          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+        }
+      },
+      "version": "1.0.0",
+      "icon": "real_estate_agent",
+      "data": {
+        "facets": [
+          "type",
+          "rooms",
+          "m2",
+          "price",
+          "district"
+        ],
+        "typeLabels": {
+          "daire": {
+            "tr": "Daire",
+            "en": "Apartment",
+            "ar": "شقة"
+          },
+          "villa": {
+            "tr": "Villa",
+            "en": "Villa",
+            "ar": "فيلا"
+          },
+          "rezidans": {
+            "tr": "Rezidans",
+            "en": "Residence",
+            "ar": "مجمّع سكني"
+          },
+          "arsa": {
+            "tr": "Arsa",
+            "en": "Land",
+            "ar": "أرض"
+          },
+          "isyeri": {
+            "tr": "İşyeri",
+            "en": "Commercial",
+            "ar": "محل تجاري"
+          }
+        },
+        "listings": [
+          {
+            "id": "ilan-001",
+            "title": {
+              "tr": "Deniz manzaralı 3+1 daire",
+              "en": "3+1 apartment with sea view",
+              "ar": "شقة 3+1 بإطلالة بحرية"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "3+1",
+            "m2": 142,
+            "price": 6850000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Kadıköy",
+              "en": "Kadikoy",
+              "ar": "قاضي كوي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0001",
+            "url": "",
+            "date": "2026-10-24",
+            "badge": {
+              "tr": "Yeni",
+              "en": "New",
+              "ar": "جديد"
+            }
+          },
+          {
+            "id": "ilan-002",
+            "title": {
+              "tr": "Bahçe katı 2+1 kiralık daire",
+              "en": "2+1 garden-floor apartment for rent",
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 95,
+            "price": 38000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Ankara",
+              "en": "Ankara",
+              "ar": "أنقرة"
+            },
+            "district": {
+              "tr": "Çankaya",
+              "en": "Cankaya",
+              "ar": "تشانكايا"
+            },
+            "img": [],
+            "permitNo": "DEMO-06-0002",
+            "url": "",
+            "date": "2026-10-22"
+          },
+          {
+            "id": "ilan-003",
+            "title": {
+              "tr": "Havuzlu müstakil villa",
+              "en": "Detached villa with pool",
+              "ar": "فيلا مستقلة مع مسبح"
+            },
+            "deal": "sale",
+            "type": "villa",
+            "rooms": "5+2",
+            "m2": 320,
+            "price": 18900000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Muğla",
+              "en": "Mugla",
+              "ar": "موغلا"
+            },
+            "district": {
+              "tr": "Bodrum",
+              "en": "Bodrum",
+              "ar": "بودروم"
+            },
+            "img": [],
+            "permitNo": "DEMO-48-0003",
+            "url": "",
+            "date": "2026-10-18"
+          },
+          {
+            "id": "ilan-004",
+            "title": {
+              "tr": "Eşyalı 1+1 kiralık daire",
+              "en": "Furnished 1+1 apartment for rent",
+              "ar": "شقة 1+1 مفروشة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "1+1",
+            "m2": 55,
+            "price": 22500,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Karşıyaka",
+              "en": "Karsiyaka",
+              "ar": "قارشيياكا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0004",
+            "url": "",
+            "date": "2026-10-15"
+          },
+          {
+            "id": "ilan-005",
+            "title": {
+              "tr": "İmarlı satılık arsa",
+              "en": "Zoned plot for sale",
+              "ar": "أرض مخططة للبيع"
+            },
+            "deal": "sale",
+            "type": "arsa",
+            "rooms": "",
+            "m2": 600,
+            "price": 3200000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Urla",
+              "en": "Urla",
+              "ar": "أورلا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0005",
+            "url": "",
+            "date": "2026-10-11"
+          },
+          {
+            "id": "ilan-006",
+            "title": {
+              "tr": "Cadde üstü kiralık dükkân",
+              "en": "Street-front shop for rent",
+              "ar": "محل على الشارع الرئيسي للإيجار"
+            },
+            "deal": "rent",
+            "type": "isyeri",
+            "rooms": "",
+            "m2": 120,
+            "price": 65000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Şişli",
+              "en": "Sisli",
+              "ar": "شيشلي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0006",
+            "url": "",
+            "date": "2026-10-08"
+          },
+          {
+            "id": "ilan-007",
+            "title": {
+              "tr": "Site içinde 2+1 daire",
+              "en": "2+1 apartment in a gated complex",
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 100,
+            "price": 4150000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Bursa",
+              "en": "Bursa",
+              "ar": "بورصة"
+            },
+            "district": {
+              "tr": "Nilüfer",
+              "en": "Nilufer",
+              "ar": "نيلوفر"
+            },
+            "img": [],
+            "permitNo": "DEMO-16-0007",
+            "url": "",
+            "date": "2026-10-05"
+          },
+          {
+            "id": "ilan-008",
+            "title": {
+              "tr": "Merkezi konumda 1+1 rezidans",
+              "en": "1+1 residence in a central location",
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+            },
+            "deal": "sale",
+            "type": "rezidans",
+            "rooms": "1+1",
+            "m2": 70,
+            "price": 5300000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Beşiktaş",
+              "en": "Besiktas",
+              "ar": "بشيكتاش"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0008",
+            "url": "",
+            "date": "2026-10-02"
+          }
+        ]
+      },
+      "index": 3
+    },
+    {
+      "name": "İstatistik Bandı 1",
+      "path": "stats-1",
+      "local": "body",
+      "category": "stats",
+      "id": "k8st01",
+      "desing": {
+        "max": "1200px",
+        "gradient": "linear-gradient(135deg, color-mix(in srgb, var(--mx-site-primary, #2563eb) 42%, #000), color-mix(in srgb, var(--mx-site-primary, #2563eb) 24%, #000))",
+        "numbercolor": "#ffffff",
+        "labelcolor": "rgba(255,255,255,.88)",
+        "iconsize": "56px",
+        "iconbox": "88px",
+        "stil": ""
+      },
+      "version": "1.0.0",
+      "icon": "monitoring",
+      "data": [
+        {
+          "number": 150,
+          "suffix": "+",
+          "label": {
+            "tr": "Tamamlanan Proje",
+            "en": "Completed Projects",
+            "ar": "مشروع منجز"
+          },
+          "icon": "task_alt"
+        },
+        {
+          "number": 50,
+          "suffix": "+",
+          "label": {
+            "tr": "Mutlu Müşteri",
+            "en": "Happy Customers",
+            "ar": "عميل سعيد"
+          },
+          "icon": "sentiment_satisfied"
+        },
+        {
+          "number": 10,
+          "suffix": "+",
+          "label": {
+            "tr": "Yıllık Deneyim",
+            "en": "Years of Experience",
+            "ar": "سنوات من الخبرة"
+          },
+          "icon": "workspace_premium"
+        },
+        {
+          "number": 24,
+          "suffix": "/7",
+          "label": {
+            "tr": "Destek",
+            "en": "Support",
+            "ar": "الدعم"
+          },
+          "icon": "support_agent"
+        }
+      ],
+      "index": 4
+    },
+    {
+      "name": "Ekip 1",
+      "path": "team-1",
+      "local": "body",
+      "category": "team",
+      "id": "k8tm01",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "badge": {
+          "tr": "Ekip",
+          "en": "Team",
+          "ar": "الفريق"
+        },
+        "title": {
+          "tr": "Danışmanlarımız",
+          "en": "Our advisors",
+          "ar": "مستشارونا"
+        },
+        "description": {
+          "tr": "Alanında deneyimli ekibimiz projelerinize değer katmak için burada.",
+          "en": "Our experienced team is here to add value to your projects.",
+          "ar": "فريقنا ذو الخبرة هنا ليضيف قيمة إلى مشاريعك."
+        },
+        "accentText": "#ffffff"
+      },
+      "version": "1.0.0",
+      "icon": "groups",
+      "data": [
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Kurucu / CEO",
+            "en": "Founder / CEO",
+            "ar": "المؤسس / الرئيس التنفيذي"
+          },
+          "bio": {
+            "tr": "10+ yıllık sektör deneyimi ile strateji ve yönetim.",
+            "en": "Strategy and management with 10+ years of industry experience.",
+            "ar": "الاستراتيجية والإدارة بخبرة تتجاوز 10 سنوات في القطاع."
+          },
+          "img": ""
+        },
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Tasarım Direktörü",
+            "en": "Design Director",
+            "ar": "مدير التصميم"
+          },
+          "bio": {
+            "tr": "Marka kimliği ve kullanıcı deneyimi tasarımı.",
+            "en": "Brand identity and user experience design.",
+            "ar": "تصميم هوية العلامة التجارية وتجربة المستخدم."
+          },
+          "img": ""
+        },
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Yazılım Geliştirici",
+            "en": "Software Developer",
+            "ar": "مطوّر برمجيات"
+          },
+          "bio": {
+            "tr": "Modern web teknolojileri ile ölçeklenebilir çözümler.",
+            "en": "Scalable solutions with modern web technologies.",
+            "ar": "حلول قابلة للتوسّع بتقنيات الويب الحديثة."
+          },
+          "img": ""
+        }
+      ],
+      "index": 5
+    },
+    {
+      "name": "Footer 3",
+      "path": "footer-3",
+      "local": "footer",
+      "category": "footer",
+      "id": "k8ft01",
+      "desing": {
+        "showlang": true,
+        "bgcolor": "var(--mx-site-surface-2, #f1f1ee)",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "minimal_design": true,
+        "social_media": false,
+        "logo_maxh": "60px",
+        "logo_plate": false,
+        "contact_line": "auto",
+        "logoDark": "",
+        "duzen": "",
+        "slogan": "",
+        "ikinciSutun": "",
+        "iletisimNot": ""
+      },
+      "version": "1.0.0",
+      "icon": "widgets",
+      "data": [],
+      "index": 6
+    },
+    {
+      "name": "İletişim",
+      "path": "contact-3",
+      "local": "body",
+      "category": "contact",
+      "id": "k8ct01",
+      "desing": {
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "name": {
+          "tr": "Bize Ulaşın",
+          "en": "Contact Us",
+          "ar": "تواصل معنا"
+        },
+        "margin": "30px 0px 30px 0px",
+        "linkcolor": "var(--mx-site-primary, #2563eb)",
+        "stil": ""
+      },
+      "version": "1.0.0",
+      "icon": "contact_mail",
+      "data": [
+        {
+          "icon": "phone",
+          "text": "+90",
+          "url": ""
+        },
+        {
+          "icon": "email",
+          "text": ""
+        },
+        {
+          "icon": "map",
+          "text": ""
+        }
+      ],
+      "index": 7
+    },
+    {
+      "name": "Maps",
+      "path": "map-2",
+      "local": "body",
+      "category": "map",
+      "id": "k8mp01",
+      "desing": {
+        "height": "200px",
+        "opacity": "0.5",
+        "backgroundcolor": "#ffffff",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "img": "map.png",
+        "externalUrl": "",
+        "margin": "0px 0px 0px 0px"
+      },
+      "version": "1.0.0",
+      "icon": "widgets",
+      "index": 8
+    },
+    {
+      "name": "Tanıtım Modülü",
+      "path": "module-1",
+      "local": "body",
+      "category": "module",
+      "id": "k8in01",
+      "desing": {
+        "name": {
+          "tr": "Hakkımızda",
+          "en": "About us",
+          "ar": "من نحن"
+        },
+        "description": {
+          "tr": "Bu sayfa bir tema örneğidir; içerik demo üretiminde doldurulur.",
+          "en": "This page is a theme sample; its content is filled in during demo production.",
+          "ar": "هذه الصفحة نموذج للقالب؛ يُملأ محتواها عند إنتاج العرض التجريبي."
+        },
+        "name2": {
+          "tr": "Vizyonumuz",
+          "en": "Our Vision",
+          "ar": "رؤيتنا"
+        },
+        "spot2": {
+          "tr": "Sektörümüzde yenilikçi yaklaşımlarla öncü olmak.",
+          "en": "To lead our industry with innovative approaches.",
+          "ar": "أن نكون روّادًا في قطاعنا بأساليب مبتكرة."
+        },
+        "icon2": "visibility",
+        "name3": {
+          "tr": "Misyonumuz",
+          "en": "Our Mission",
+          "ar": "مهمتنا"
+        },
+        "spot3": {
+          "tr": "İhtiyaç duyulan çözümleri hızlı ve şeffaf sunmak.",
+          "en": "Deliver needed solutions quickly and transparently.",
+          "ar": "تقديم الحلول المطلوبة بسرعة وشفافية."
+        },
+        "icon3": "flag",
+        "img": "index.jpg",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "fontcolor": "var(--mx-site-text, #1b1b1b)",
+        "margintop": "20",
+        "marginbotton": "20",
+        "title": {
+          "tr": "Kurumsal",
+          "en": "Corporate",
+          "ar": "المؤسسة"
+        },
+        "stil": ""
+      },
+      "version": "1.1.0",
+      "icon": "business",
+      "index": 9
+    },
+    {
+      "name": "İlan Filtre (Emlak İlan Listesi)",
+      "path": "ilan-filtre",
+      "local": "body",
+      "category": "page-list",
+      "id": "k8il02",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #ffffff)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "pageSize": 6,
+        "sort": "date",
+        "urlState": true,
+        "title": {
+          "tr": "Emlak İlanları",
+          "en": "Property Listings",
+          "ar": "إعلانات العقارات"
+        },
+        "subtitle": {
+          "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
+          "en": "Filter, sort and compare properties for sale and for rent.",
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+        },
+        "searchLabel": {
+          "tr": "İlan ara",
+          "en": "Search listings",
+          "ar": "ابحث في الإعلانات"
+        },
+        "searchPlaceholder": {
+          "tr": "Semt veya ilan başlığı…",
+          "en": "District or listing title…",
+          "ar": "الحي أو عنوان الإعلان…"
+        },
+        "dealGroupLabel": {
+          "tr": "İşlem türü",
+          "en": "Deal type",
+          "ar": "نوع الصفقة"
+        },
+        "dealAll": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "dealSale": {
+          "tr": "Satılık",
+          "en": "For sale",
+          "ar": "للبيع"
+        },
+        "dealRent": {
+          "tr": "Kiralık",
+          "en": "For rent",
+          "ar": "للإيجار"
+        },
+        "filtersTitle": {
+          "tr": "Filtreler",
+          "en": "Filters",
+          "ar": "التصفية"
+        },
+        "typeTitle": {
+          "tr": "Emlak türü",
+          "en": "Property type",
+          "ar": "نوع العقار"
+        },
+        "roomsTitle": {
+          "tr": "Oda sayısı",
+          "en": "Rooms",
+          "ar": "عدد الغرف"
+        },
+        "m2Title": {
+          "tr": "Alan (m²)",
+          "en": "Area (m²)",
+          "ar": "المساحة (م²)"
+        },
+        "priceTitle": {
+          "tr": "Fiyat",
+          "en": "Price",
+          "ar": "السعر"
+        },
+        "districtTitle": {
+          "tr": "Semt",
+          "en": "District",
+          "ar": "الحي"
+        },
+        "districtAll": {
+          "tr": "Tüm semtler",
+          "en": "All districts",
+          "ar": "كل الأحياء"
+        },
+        "minLabel": {
+          "tr": "En az",
+          "en": "Min",
+          "ar": "الحد الأدنى"
+        },
+        "maxLabel": {
+          "tr": "En çok",
+          "en": "Max",
+          "ar": "الحد الأقصى"
+        },
+        "m2Unit": {
+          "tr": "m²",
+          "en": "m²",
+          "ar": "م²"
+        },
+        "sortLabel": {
+          "tr": "Sırala",
+          "en": "Sort by",
+          "ar": "ترتيب حسب"
+        },
+        "sortDate": {
+          "tr": "En yeni",
+          "en": "Newest",
+          "ar": "الأحدث"
+        },
+        "sortPrice": {
+          "tr": "Fiyat: düşükten yükseğe",
+          "en": "Price: low to high",
+          "ar": "السعر: من الأقل إلى الأعلى"
+        },
+        "sortPriceDesc": {
+          "tr": "Fiyat: yüksekten düşüğe",
+          "en": "Price: high to low",
+          "ar": "السعر: من الأعلى إلى الأقل"
+        },
+        "sortM2": {
+          "tr": "Alan: büyükten küçüğe",
+          "en": "Area: large to small",
+          "ar": "المساحة: من الأكبر إلى الأصغر"
+        },
+        "sortM2Asc": {
+          "tr": "Alan: küçükten büyüğe",
+          "en": "Area: small to large",
+          "ar": "المساحة: من الأصغر إلى الأكبر"
+        },
+        "resetFilters": {
+          "tr": "Filtreleri temizle",
+          "en": "Clear filters",
+          "ar": "مسح عوامل التصفية"
+        },
+        "resultCount": {
+          "tr": {
+            "one": "{n} ilan bulundu",
+            "other": "{n} ilan bulundu"
+          },
+          "en": {
+            "one": "{n} listing found",
+            "other": "{n} listings found"
+          },
+          "ar": {
+            "zero": "لم يتم العثور على إعلانات",
+            "one": "تم العثور على إعلان واحد",
+            "two": "تم العثور على إعلانين",
+            "few": "تم العثور على {n} إعلانات",
+            "many": "تم العثور على {n} إعلانًا",
+            "other": "تم العثور على {n} إعلان"
+          }
+        },
+        "photoCount": {
+          "tr": {
+            "one": "{n} fotoğraf",
+            "other": "{n} fotoğraf"
+          },
+          "en": {
+            "one": "{n} photo",
+            "other": "{n} photos"
+          },
+          "ar": {
+            "one": "صورة واحدة",
+            "two": "صورتان",
+            "few": "{n} صور",
+            "many": "{n} صورة",
+            "other": "{n} صورة"
+          }
+        },
+        "noResultTitle": {
+          "tr": "Sonuç bulunamadı",
+          "en": "No results found",
+          "ar": "لم يتم العثور على نتائج"
+        },
+        "noResultText": {
+          "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
+          "en": "Try loosening or clearing your filters.",
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+        },
+        "pagesLabel": {
+          "tr": "Sayfalama",
+          "en": "Pagination",
+          "ar": "التنقل بين الصفحات"
+        },
+        "prevPage": {
+          "tr": "Önceki sayfa",
+          "en": "Previous page",
+          "ar": "الصفحة السابقة"
+        },
+        "nextPage": {
+          "tr": "Sonraki sayfa",
+          "en": "Next page",
+          "ar": "الصفحة التالية"
+        },
+        "pageN": {
+          "tr": "Sayfa {n}",
+          "en": "Page {n}",
+          "ar": "الصفحة {n}"
+        },
+        "permitLabel": {
+          "tr": "Yetki belgesi no",
+          "en": "Authorization certificate no.",
+          "ar": "رقم شهادة التفويض"
+        },
+        "permitDemo": {
+          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
+          "en": "Authorization no.: sample listing (DEMO)",
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+        },
+        "perMonth": {
+          "tr": "/ ay",
+          "en": "/ month",
+          "ar": "/ شهريًا"
+        },
+        "details": {
+          "tr": "İlan detayı",
+          "en": "View listing",
+          "ar": "تفاصيل الإعلان"
+        },
+        "dateLabel": {
+          "tr": "İlan tarihi",
+          "en": "Listed on",
+          "ar": "تاريخ الإعلان"
+        },
+        "demoNote": {
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
+          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+        }
+      },
+      "version": "1.0.0",
+      "icon": "real_estate_agent",
+      "data": {
+        "facets": [
+          "type",
+          "rooms",
+          "m2",
+          "price",
+          "district"
+        ],
+        "typeLabels": {
+          "daire": {
+            "tr": "Daire",
+            "en": "Apartment",
+            "ar": "شقة"
+          },
+          "villa": {
+            "tr": "Villa",
+            "en": "Villa",
+            "ar": "فيلا"
+          },
+          "rezidans": {
+            "tr": "Rezidans",
+            "en": "Residence",
+            "ar": "مجمّع سكني"
+          },
+          "arsa": {
+            "tr": "Arsa",
+            "en": "Land",
+            "ar": "أرض"
+          },
+          "isyeri": {
+            "tr": "İşyeri",
+            "en": "Commercial",
+            "ar": "محل تجاري"
+          }
+        },
+        "listings": [
+          {
+            "id": "ilan-001",
+            "title": {
+              "tr": "Deniz manzaralı 3+1 daire",
+              "en": "3+1 apartment with sea view",
+              "ar": "شقة 3+1 بإطلالة بحرية"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "3+1",
+            "m2": 142,
+            "price": 6850000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Kadıköy",
+              "en": "Kadikoy",
+              "ar": "قاضي كوي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0001",
+            "url": "",
+            "date": "2026-10-24",
+            "badge": {
+              "tr": "Yeni",
+              "en": "New",
+              "ar": "جديد"
+            }
+          },
+          {
+            "id": "ilan-002",
+            "title": {
+              "tr": "Bahçe katı 2+1 kiralık daire",
+              "en": "2+1 garden-floor apartment for rent",
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 95,
+            "price": 38000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Ankara",
+              "en": "Ankara",
+              "ar": "أنقرة"
+            },
+            "district": {
+              "tr": "Çankaya",
+              "en": "Cankaya",
+              "ar": "تشانكايا"
+            },
+            "img": [],
+            "permitNo": "DEMO-06-0002",
+            "url": "",
+            "date": "2026-10-22"
+          },
+          {
+            "id": "ilan-003",
+            "title": {
+              "tr": "Havuzlu müstakil villa",
+              "en": "Detached villa with pool",
+              "ar": "فيلا مستقلة مع مسبح"
+            },
+            "deal": "sale",
+            "type": "villa",
+            "rooms": "5+2",
+            "m2": 320,
+            "price": 18900000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Muğla",
+              "en": "Mugla",
+              "ar": "موغلا"
+            },
+            "district": {
+              "tr": "Bodrum",
+              "en": "Bodrum",
+              "ar": "بودروم"
+            },
+            "img": [],
+            "permitNo": "DEMO-48-0003",
+            "url": "",
+            "date": "2026-10-18"
+          },
+          {
+            "id": "ilan-004",
+            "title": {
+              "tr": "Eşyalı 1+1 kiralık daire",
+              "en": "Furnished 1+1 apartment for rent",
+              "ar": "شقة 1+1 مفروشة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "1+1",
+            "m2": 55,
+            "price": 22500,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Karşıyaka",
+              "en": "Karsiyaka",
+              "ar": "قارشيياكا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0004",
+            "url": "",
+            "date": "2026-10-15"
+          },
+          {
+            "id": "ilan-005",
+            "title": {
+              "tr": "İmarlı satılık arsa",
+              "en": "Zoned plot for sale",
+              "ar": "أرض مخططة للبيع"
+            },
+            "deal": "sale",
+            "type": "arsa",
+            "rooms": "",
+            "m2": 600,
+            "price": 3200000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Urla",
+              "en": "Urla",
+              "ar": "أورلا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0005",
+            "url": "",
+            "date": "2026-10-11"
+          },
+          {
+            "id": "ilan-006",
+            "title": {
+              "tr": "Cadde üstü kiralık dükkân",
+              "en": "Street-front shop for rent",
+              "ar": "محل على الشارع الرئيسي للإيجار"
+            },
+            "deal": "rent",
+            "type": "isyeri",
+            "rooms": "",
+            "m2": 120,
+            "price": 65000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Şişli",
+              "en": "Sisli",
+              "ar": "شيشلي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0006",
+            "url": "",
+            "date": "2026-10-08"
+          },
+          {
+            "id": "ilan-007",
+            "title": {
+              "tr": "Site içinde 2+1 daire",
+              "en": "2+1 apartment in a gated complex",
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 100,
+            "price": 4150000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Bursa",
+              "en": "Bursa",
+              "ar": "بورصة"
+            },
+            "district": {
+              "tr": "Nilüfer",
+              "en": "Nilufer",
+              "ar": "نيلوفر"
+            },
+            "img": [],
+            "permitNo": "DEMO-16-0007",
+            "url": "",
+            "date": "2026-10-05"
+          },
+          {
+            "id": "ilan-008",
+            "title": {
+              "tr": "Merkezi konumda 1+1 rezidans",
+              "en": "1+1 residence in a central location",
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+            },
+            "deal": "sale",
+            "type": "rezidans",
+            "rooms": "1+1",
+            "m2": 70,
+            "price": 5300000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Beşiktaş",
+              "en": "Besiktas",
+              "ar": "بشيكتاش"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0008",
+            "url": "",
+            "date": "2026-10-02"
+          }
+        ]
+      },
+      "index": 10
+    },
+    {
+      "name": "Demo Kredi Şeridi",
+      "description": "Demo sitelerin alt bilgisinde duran kredi şeridi: «Bu demo Webyapar tarafından hazırlanmıştır — Bu temayı iste». Marka adı çevrilmez (Latin, dir=ltr izole), bağlantı demo adına göre webyapar.com/temalar#<slug>. Üç dil (TR/EN/AR), mantıksal CSS (RTL), mobilde sarar, reduced-motion'a saygılı.",
+      "version": "1.0.0",
+      "icon": "campaign",
+      "category": "demo",
+      "tags": [
+        "demo",
+        "footer",
+        "kredi",
+        "rtl"
+      ],
+      "desing": {
+        "href": "https://webyapar.com/temalar#kuyumcu-6",
+        "brand": "Webyapar",
+        "text": {
+          "tr": "Bu demo {brand} tarafından hazırlanmıştır —",
+          "en": "This demo was prepared by {brand} —",
+          "ar": "تم إعداد هذا العرض التجريبي بواسطة {brand} —"
+        },
+        "ctaText": {
+          "tr": "Bu temayı iste",
+          "en": "Get this theme",
+          "ar": "اطلب هذا القالب"
+        },
+        "newTabText": {
+          "tr": "(yeni sekmede açılır)",
+          "en": "(opens in a new tab)",
+          "ar": "(يفتح في علامة تبويب جديدة)"
+        },
+        "ariaLabel": {
+          "tr": "Demo bilgisi",
+          "en": "Demo credit",
+          "ar": "معلومات العرض التجريبي"
+        }
+      },
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "a3fjj9",
+      "path": "demo-kredi",
+      "local": "footer",
+      "data": [],
+      "index": 11
+    },
+    {
+      "name": {
+        "tr": "Sade Menü — Bölünmüş",
+        "en": "Simple Menu — Split",
+        "ar": "قائمة بسيطة — مقسّمة"
+      },
+      "description": "Tek satır bölünmüş menü: logo tam ortada, sayfa bağlantıları iki yana eşit bölünür (ilk yarı başta, ikinci yarı sonda); bağlantılar büyük harfli, hover'da vurgu rengi. Mobilde tam ekran örtü menü (role=dialog, aria-modal, odak tuzağı, Esc, odak geri dönüşü) — büyük bağlantılar ve dil seçici. Sayfalar menu-10 ile aynı kaynaktan.",
+      "path": "menu-sade-3",
+      "local": "header",
+      "category": "menu",
+      "subCategory": "bolunmus",
+      "version": "1.0.0",
+      "update": "2026-11-01",
+      "icon": "menu",
+      "tags": [
+        "menu",
+        "sade",
+        "header",
+        "navigation",
+        "ar"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": true,
+        "kaynak": "webmakerdata.pagesetting (modulestatus.page) → sayfa satırları + data[] ek bağlantılar"
+      },
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
+        "logo_h": "40px",
+        "showlang": true,
+        "sticky": true,
+        "menuLabel": {
+          "tr": "Menü",
+          "en": "Menu",
+          "ar": "القائمة"
+        },
+        "openLabel": {
+          "tr": "Menüyü aç",
+          "en": "Open menu",
+          "ar": "افتح القائمة"
+        },
+        "closeLabel": {
+          "tr": "Menüyü kapat",
+          "en": "Close menu",
+          "ar": "أغلق القائمة"
+        }
+      },
+      "data": [],
+      "id": "9kfr4p",
+      "index": 12
+    },
+    {
+      "name": "Tanıtım Sinema — tam genişlik görsel, altında iki sütun metin",
+      "description": "Üstte sinemaskop oranlı tam genişlik görsel (yavaş yakınlaşma), altında iki sütun: solda üst etiket + dev başlık, sağda metin, maddeler, CTA. Görsel önce gelir (medya baskın, yatay sinema oranı); metin altta gazete gibi iki sütuna bölünür. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık ve metin yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "panorama",
+      "category": "module",
+      "subCategory": "cinematic",
+      "tags": [
+        "module",
+        "cinematic",
+        "media",
+        "two-column",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Karaköy · el yapımı",
+          "en": "Karakoy · handmade",
+          "ar": "كاراكوي · صناعة يدوية"
+        },
+        "baslik": {
+          "tr": "Tek bir altın telden doğan çizgiler",
+          "en": "Lines born from a single gold wire",
+          "ar": "خطوط وُلدت من سلك ذهبي واحد"
+        },
+        "metin": {
+          "tr": "Nüve Atelier; geri dönüştürülmüş altından, minimal çizgide alyans, tektaş ve küpeleri Karaköy'deki atölyesinde elde üretir. Her parça ayar damgası ve gram bilgisiyle teslim edilir. Demo site: atölye, seri ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "Nuve Atelier hand-makes wedding bands, solitaires and earrings in a minimal line from recycled gold in its Karakoy atelier. Every piece is delivered with its karat hallmark and weight. Demo site: the atelier, series and products are fictional; images are representative.",
+          "ar": "يصنع Nüve Atelier يدويًا الدبل والسوليتير والأقراط بخط بسيط من ذهب معاد تدويره في مشغله في كاراكوي. تُسلَّم كل قطعة مع دمغة العيار والوزن. موقع تجريبي: المشغل والسلسلة والمنتجات افتراضية، والصور تمثيلية."
+        },
+        "img": "kuyumcu-urun-yuzuk-2.webp",
+        "img2": "kuyumcu-yuzuk-olcusu.webp",
+        "cta_ad": {
+          "tr": "Atölye randevusu",
+          "en": "Book an atelier visit",
+          "ar": "احجز زيارة للمشغل"
+        },
+        "cta_url": "randevu",
+        "cta2_ad": {
+          "tr": "Seriyi gör",
+          "en": "See the series",
+          "ar": "شاهد السلسلة"
+        },
+        "cta2_url": "koleksiyonlar",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ikon": "recycling",
+          "baslik": {
+            "tr": "Geri dönüştürülmüş altın",
+            "en": "Recycled gold",
+            "ar": "ذهب معاد تدويره"
+          },
+          "metin": {
+            "tr": "14 ve 18 ayar, milyem damgalı.",
+            "en": "14K and 18K, hallmarked.",
+            "ar": "عيار 14 و18، مدموغ."
+          }
+        },
+        {
+          "ikon": "pan_tool",
+          "baslik": {
+            "tr": "Elde üretim",
+            "en": "Handmade",
+            "ar": "صناعة يدوية"
+          },
+          "metin": {
+            "tr": "Her parça tek ustanın tezgâhında.",
+            "en": "Every piece on one maker's bench.",
+            "ar": "كل قطعة على طاولة صانع واحد."
+          }
+        },
+        {
+          "ikon": "event_available",
+          "baslik": {
+            "tr": "Randevuyla atölye",
+            "en": "Atelier by appointment",
+            "ar": "المشغل بموعد"
+          },
+          "metin": {
+            "tr": "Çarşamba–Pazar, iki adımda randevu.",
+            "en": "Wednesday to Sunday, booked in two steps.",
+            "ar": "من الأربعاء إلى الأحد، الحجز بخطوتين."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data",
+        "alanlar": {
+          "ikon": "madde ikonu (Material Symbols)",
+          "baslik": "madde başlığı (dil sözlüğü, zorunlu)",
+          "metin": "madde metni (dil sözlüğü)",
+          "url": "madde bağlantısı"
+        }
+      },
+      "id": "xkh95e",
+      "path": "tanitim-sinema",
+      "local": "body",
+      "index": 13
+    },
+    {
+      "name": "Zaman Hikâye — bölüt şeritli, kendiliğinden ilerleyen dönem kareleri",
+      "description": "Sosyal medya hikâyesi dili: dikey (4:5) tek kare görünür, üstte her dönem için bir bölüt şeridi süreyle dolar ve kare kendiliğinden ilerler; yanda yuvarlak hikâye halkaları (görsel/ikon, yıl, başlık — görülenler soluk halka) ile atlanır, altta önceki · duraklat · sonraki ve «2 / 4» konumu. Üzerine gelince, odakta ve ekran dışındayken durur; reduced-motion'da otomatik geçiş kapalı. JS yokken tüm kareler ızgarada. zaman-sekme-yil ve zaman-kurulus-surgu da tek dönem gösterir ama kullanıcı seçene dek durur; zaman-hikaye zamanlı otomatik ilerleyen (bölüt ilerleme şeritli) dikey kare oynatıcıdır, halka avatarlarla gezilir ve duraklatılır — vitrin/mağaza markalarının hikâye dili; film-seridi/ray yatay kaydırmadır. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "amp_stories",
+      "category": "timeline",
+      "subCategory": "stories",
+      "tags": [
+        "timeline",
+        "stories",
+        "autoplay",
+        "progress",
+        "interactive",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Seri hikâyesi",
+          "en": "The series story",
+          "ar": "قصة السلسلة"
+        },
+        "baslik": {
+          "tr": "«Çizgi» serisi",
+          "en": "The «Line» series",
+          "ar": "سلسلة «الخط»"
+        },
+        "metin": {
+          "tr": "«Çizgi» serisi: tek bir altın telden doğan alyans ve tektaşlar",
+          "en": "«Line» series: bands and solitaires born from a single gold wire",
+          "ar": "سلسلة «الخط»: دبل وسوليتير من سلك ذهبي واحد"
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "etiket": {
+            "tr": "01 · Tel",
+            "en": "01 · Wire",
+            "ar": "01 · السلك"
+          },
+          "ikon": "gesture",
+          "img": "kuyumcu-atolye-el.webp",
+          "baslik": {
+            "tr": "Tek tel",
+            "en": "A single wire",
+            "ar": "سلك واحد"
+          },
+          "metin": {
+            "tr": "Seri, 1,6 mm'lik tek bir 14 ayar altın telle başlar; tel eritilmeden, yalnız bükülerek biçimlenir.",
+            "en": "The series begins with a single 1.6 mm wire of 14K gold, shaped only by bending, never re-melted.",
+            "ar": "تبدأ السلسلة بسلك واحد من ذهب عيار 14 بسماكة 1.6 مم، يُشكَّل بالثني فقط دون صهر."
+          }
+        },
+        {
+          "etiket": {
+            "tr": "02 · Form",
+            "en": "02 · Form",
+            "ar": "02 · الشكل"
+          },
+          "ikon": "radio_button_unchecked",
+          "img": "kuyumcu-urun-yuzuk-2.webp",
+          "baslik": {
+            "tr": "Alyans",
+            "en": "The band",
+            "ar": "الدبلة"
+          },
+          "metin": {
+            "tr": "Tel çekiçle yuvarlanır, ek yeri lehimlenir ve mat dokuyla bitirilir: iki alyans aynı telin iki ucundan.",
+            "en": "The wire is hammered round, the join soldered and finished matte: two bands from the two ends of one wire.",
+            "ar": "يُطرق السلك ليستدير ويُلحم موضع الوصل ويُنهى بلمسة مطفأة: دبلتان من طرفي السلك نفسه."
+          }
+        },
+        {
+          "etiket": {
+            "tr": "03 · Taş",
+            "en": "03 · Stone",
+            "ar": "03 · الحجر"
+          },
+          "ikon": "diamond",
+          "img": "kuyumcu-urun-yuzuk-1.webp",
+          "baslik": {
+            "tr": "Tektaş",
+            "en": "The solitaire",
+            "ar": "السوليتير"
+          },
+          "metin": {
+            "tr": "Aynı çizgi dört ince tırnakla 0,30 ct pırlantayı taşır; taş, telin devamıymış gibi durur.",
+            "en": "The same line holds a 0.30 ct diamond in four slim prongs, the stone seeming to continue the wire.",
+            "ar": "يحمل الخط نفسه ألماسة 0.30 قيراط بأربعة مخالب رفيعة، فيبدو الحجر امتدادًا للسلك."
+          }
+        },
+        {
+          "etiket": {
+            "tr": "04 · Teslim",
+            "en": "04 · Delivery",
+            "ar": "04 · التسليم"
+          },
+          "ikon": "redeem",
+          "img": "kuyumcu-urun-kupe.webp",
+          "baslik": {
+            "tr": "Keten kutu",
+            "en": "A linen box",
+            "ar": "علبة من الكتان"
+          },
+          "metin": {
+            "tr": "Her parça ayar, gram ve taş bilgisini yazan bir kartla keten kutuda teslim edilir.",
+            "en": "Each piece is delivered in a linen box with a card stating karat, weight and stone.",
+            "ar": "تُسلَّم كل قطعة في علبة من الكتان مع بطاقة تذكر العيار والوزن والحجر."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "etiket": "yıl / tarih / dönem (dil sözlüğü ya da düz metin)",
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "ikon": "Material Symbols adı",
+          "img": "görsel yolu (destekleyen yerleşimde)",
+          "url": "iç/dış bağlantı"
+        }
+      },
+      "id": "9xsc0s",
+      "path": "zaman-hikaye",
+      "local": "body",
+      "index": 14
+    },
+    {
+      "name": "Kuyum Koleksiyon Vitrini",
+      "description": "Kuyumcu koleksiyon vitrini: ürün kartında görsel, ad, koleksiyon/kategori, ayar, gram, taş bilgisi ve işçilik notu ayrı satırlarda (dl) verilir; fiyat GÖSTERİLMEZ — «Fiyat için danışın» bağlantısı (altın fiyatı anlık değiştiği için). Kategori çipleri (aria-pressed) ile istemci süzgeci; JS kapalıyken tüm kartlar görünür. Görsel yoksa simge yer tutucu. Veri desing.cats[] + data.items[{name,cat,ayar,gram,tas,iscilik,img,url}].",
+      "version": "1.0.0",
+      "icon": "diamond",
+      "category": "page-list",
+      "tags": [
+        "kuyumcu",
+        "koleksiyon",
+        "mücevher",
+        "ayar",
+        "gram",
+        "vitrin"
+      ],
+      "desing": {
+        "max": "1240px",
+        "ctaUrl": "randevu",
+        "title": {
+          "tr": "Seriler",
+          "en": "Series",
+          "ar": "السلاسل"
+        },
+        "description": {
+          "tr": "Alyans çifti, tektaş, küpe, ince kolye ve gümüş: ayar, gram, taş ve işçilik kartında. Bedel atölye randevusunda, o günün altın fiyatıyla yazılı verilir.",
+          "en": "Wedding band pair, solitaire, earrings, fine necklace and silver: karat, weight, stone and labour on each card. The price is given in writing at the atelier visit, at that day's gold rate.",
+          "ar": "زوج الدبل والسوليتير والأقراط والقلادة الرفيعة والفضة: العيار والوزن والحجر والمصنعية على كل بطاقة. يُعطى السعر كتابيًا في زيارة المشغل بسعر الذهب في ذلك اليوم."
+        },
+        "filterLabel": {
+          "tr": "Kategoriye göre süz",
+          "en": "Filter by category",
+          "ar": "التصفية حسب الفئة"
+        },
+        "allLabel": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "ayarLabel": {
+          "tr": "Ayar",
+          "en": "Karat",
+          "ar": "العيار"
+        },
+        "gramLabel": {
+          "tr": "Gram",
+          "en": "Weight",
+          "ar": "الوزن"
+        },
+        "tasLabel": {
+          "tr": "Taş",
+          "en": "Stone",
+          "ar": "الحجر"
+        },
+        "iscilikLabel": {
+          "tr": "İşçilik",
+          "en": "Workmanship",
+          "ar": "المصنعية"
+        },
+        "ayarFmt": {
+          "tr": "{n} ayar",
+          "en": "{n}K",
+          "ar": "عيار {n}"
+        },
+        "gramFmt": {
+          "tr": "{n} gr",
+          "en": "{n} g",
+          "ar": "{n} غ"
+        },
+        "ctaText": {
+          "tr": "Atölyede deneyin",
+          "en": "Try it at the atelier",
+          "ar": "جرّبها في المشغل"
+        },
+        "detailText": {
+          "tr": "Ürünü incele",
+          "en": "View piece",
+          "ar": "عرض القطعة"
+        },
+        "countFmt": {
+          "tr": "{n} ürün",
+          "en": "{n} pieces",
+          "ar": "عدد القطع: {n}"
+        },
+        "emptyText": {
+          "tr": "Bu kategoride ürün yok.",
+          "en": "No pieces in this category.",
+          "ar": "لا توجد قطع في هذه الفئة."
+        },
+        "sampleNote": {
+          "tr": "Demo site: atölye, seri ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "Demo site: the atelier, series and products are fictional; images are representative.",
+          "ar": "موقع تجريبي: المشغل والسلسلة والمنتجات افتراضية، والصور تمثيلية."
+        },
+        "cats": [
+          {
+            "key": "alyans",
+            "name": {
+              "tr": "Alyans",
+              "en": "Wedding bands",
+              "ar": "دبل الزواج"
+            }
+          },
+          {
+            "key": "pirlanta",
+            "name": {
+              "tr": "Pırlanta",
+              "en": "Diamonds",
+              "ar": "الألماس"
+            }
+          },
+          {
+            "key": "kupe",
+            "name": {
+              "tr": "Küpe",
+              "en": "Earrings",
+              "ar": "الأقراط"
+            }
+          },
+          {
+            "key": "kolye",
+            "name": {
+              "tr": "Kolye",
+              "en": "Necklaces",
+              "ar": "القلائد"
+            }
+          },
+          {
+            "key": "gumus",
+            "name": {
+              "tr": "Gümüş",
+              "en": "Silver",
+              "ar": "الفضة"
+            }
+          }
+        ]
+      },
+      "data": {
+        "ornek": false,
+        "items": [
+          {
+            "name": {
+              "tr": "14 Ayar Alyans Çifti",
+              "en": "14K Wedding Band Pair",
+              "ar": "زوج دبل زواج عيار 14"
+            },
+            "cat": "alyans",
+            "ayar": "14",
+            "gram": 8.2,
+            "tas": "",
+            "iscilik": {
+              "tr": "İşçilik 90 milyem",
+              "en": "Labour 90 per mille",
+              "ar": "المصنعية 90 بالألف"
+            },
+            "img": "kuyumcu-urun-yuzuk-2.webp",
+            "url": ""
+          },
+          {
+            "name": {
+              "tr": "Pırlanta Tektaş Yüzük 0,30 ct",
+              "en": "Diamond Solitaire Ring 0.30 ct",
+              "ar": "خاتم ألماس سوليتير 0.30 قيراط"
+            },
+            "cat": "pirlanta",
+            "ayar": "14",
+            "gram": 2.6,
+            "tas": {
+              "tr": "Pırlanta 0,3 ct · G / VS2 · IGI sertifikalı",
+              "en": "Diamond 0.3 ct · G / VS2 · IGI certified",
+              "ar": "ألماس 0.3 قيراط · G / VS2 · شهادة IGI"
+            },
+            "iscilik": {
+              "tr": "İşçilik 150 milyem",
+              "en": "Labour 150 per mille",
+              "ar": "المصنعية 150 بالألف"
+            },
+            "img": "kuyumcu-urun-yuzuk-1.webp",
+            "url": ""
+          },
+          {
+            "name": {
+              "tr": "18 Ayar Damla Küpe",
+              "en": "18K Drop Earrings",
+              "ar": "أقراط متدلية عيار 18"
+            },
+            "cat": "kupe",
+            "ayar": "18",
+            "gram": 2.4,
+            "tas": "",
+            "iscilik": {
+              "tr": "İşçilik 150 milyem",
+              "en": "Labour 150 per mille",
+              "ar": "المصنعية 150 بالألف"
+            },
+            "img": "kuyumcu-urun-kupe.webp",
+            "url": ""
+          },
+          {
+            "name": {
+              "tr": "14 Ayar Zincir Kolye (Damla Uçlu)",
+              "en": "14K Chain Necklace with Drop Pendant",
+              "ar": "قلادة سلسلة عيار 14 بدلاية"
+            },
+            "cat": "kolye",
+            "ayar": "14",
+            "gram": 3.2,
+            "tas": "",
+            "iscilik": {
+              "tr": "İşçilik 120 milyem",
+              "en": "Labour 120 per mille",
+              "ar": "المصنعية 120 بالألف"
+            },
+            "img": "kuyumcu-urun-kolye-1.webp",
+            "url": ""
+          },
+          {
+            "name": {
+              "tr": "925 Ayar Gümüş Kolye",
+              "en": "925 Silver Necklace",
+              "ar": "قلادة فضة عيار 925"
+            },
+            "cat": "gumus",
+            "ayar": "925",
+            "gram": 6,
+            "tas": "",
+            "iscilik": {
+              "tr": "İşçilik 450 TL",
+              "en": "Labour 450 TRY",
+              "ar": "المصنعية 450 ليرة"
+            },
+            "img": "kuyumcu-urun-kupe.webp",
+            "url": ""
+          }
+        ]
+      },
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing.cats + data.items"
+      },
+      "id": "2l39jp",
+      "path": "koleksiyon-vitrin",
+      "local": "body",
+      "index": 15
+    },
+    {
+      "name": "Değer Nefes — nefes ritminde değişen tek değer dairesi",
+      "description": "Ortada nefes alıp veren (8 sn) yumuşak bir daire ve çevresinde yayılan halkalar; her nefeste dairenin içindeki değer sıradakiyle değişir. Altta duraklat/başlat düğmesi ve değer noktaları; üzerine gelince ya da odaklanınca döngü bekler, hareket azaltılmışsa otomatik geçiş hiç başlamaz. JS yoksa değerler kart ızgarasında. deger-sekme/deger-cip-sec seçimi kullanıcıya bırakır, deger-yorunge/deger-ikon-dev durağandır; bu modül zamanlı (nefes ritminde) otomatik döngüdür — tek değer dairenin içinde, duraklatılabilir, nokta göstergeli; iskelet üst üste binen daire + metin katmanıdır. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "self_improvement",
+      "category": "values",
+      "subCategory": "breathing-cycle",
+      "tags": [
+        "values",
+        "breathing",
+        "autoplay",
+        "cycle",
+        "pause",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Atölye",
+          "en": "Atelier",
+          "ar": "المشغل"
+        },
+        "baslik": {
+          "tr": "Az ama doğru",
+          "en": "Less, but right",
+          "ar": "أقل، لكن صحيح"
+        },
+        "metin": {
+          "tr": "Atölyenin dört alışkanlığı.",
+          "en": "Four habits of the atelier.",
+          "ar": "أربع عادات في المشغل."
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ikon": "recycling",
+          "etiket": {
+            "tr": "Malzeme",
+            "en": "Material",
+            "ar": "المادة"
+          },
+          "baslik": {
+            "tr": "Geri dönüştürülmüş altın",
+            "en": "Recycled gold",
+            "ar": "ذهب معاد تدويره"
+          },
+          "metin": {
+            "tr": "Rafineriden belgeli, 14 ve 18 ayar.",
+            "en": "Refinery-documented, 14K and 18K.",
+            "ar": "موثّق من المصفاة، عيار 14 و18."
+          }
+        },
+        {
+          "ikon": "architecture",
+          "etiket": {
+            "tr": "Biçim",
+            "en": "Form",
+            "ar": "الشكل"
+          },
+          "baslik": {
+            "tr": "Tek çizgi",
+            "en": "A single line",
+            "ar": "خط واحد"
+          },
+          "metin": {
+            "tr": "Süs yerine oran: her parça bir telden.",
+            "en": "Proportion instead of ornament: each piece from one wire.",
+            "ar": "التناسب بدل الزخرفة: كل قطعة من سلك واحد."
+          }
+        },
+        {
+          "ikon": "balance",
+          "etiket": {
+            "tr": "Şeffaflık",
+            "en": "Clarity",
+            "ar": "الشفافية"
+          },
+          "baslik": {
+            "tr": "Gram ve ayar kartı",
+            "en": "Weight and karat card",
+            "ar": "بطاقة الوزن والعيار"
+          },
+          "metin": {
+            "tr": "Her parçada milyem damgası ve tartı bilgisi.",
+            "en": "A millesimal hallmark and weight on every piece.",
+            "ar": "دمغة العيار ومعلومة الوزن على كل قطعة."
+          }
+        },
+        {
+          "ikon": "spa",
+          "etiket": {
+            "tr": "Bakım",
+            "en": "Care",
+            "ar": "العناية"
+          },
+          "baslik": {
+            "tr": "Yıllık kontrol",
+            "en": "Annual check",
+            "ar": "فحص سنوي"
+          },
+          "metin": {
+            "tr": "Temizlik ve tırnak kontrolü her yıl ücretsiz.",
+            "en": "Cleaning and prong check free every year.",
+            "ar": "التنظيف وفحص المخالب مجانًا كل عام."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "ikon": "Material Symbols adı",
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "etiket": "dil sözlüğü (küçük üst etiket)",
+          "img": "görsel yolu (destekleyen yerleşimde)",
+          "url": "iç/dış bağlantı (kartın tamamı tıklanır)"
+        }
+      },
+      "id": "a905ni",
+      "path": "deger-nefes",
+      "local": "body",
+      "index": 16
+    },
+    {
+      "name": "Değer Nefes — nefes ritminde değişen tek değer dairesi",
+      "description": "Ortada nefes alıp veren (8 sn) yumuşak bir daire ve çevresinde yayılan halkalar; her nefeste dairenin içindeki değer sıradakiyle değişir. Altta duraklat/başlat düğmesi ve değer noktaları; üzerine gelince ya da odaklanınca döngü bekler, hareket azaltılmışsa otomatik geçiş hiç başlamaz. JS yoksa değerler kart ızgarasında. deger-sekme/deger-cip-sec seçimi kullanıcıya bırakır, deger-yorunge/deger-ikon-dev durağandır; bu modül zamanlı (nefes ritminde) otomatik döngüdür — tek değer dairenin içinde, duraklatılabilir, nokta göstergeli; iskelet üst üste binen daire + metin katmanıdır. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "self_improvement",
+      "category": "values",
+      "subCategory": "breathing-cycle",
+      "tags": [
+        "values",
+        "breathing",
+        "autoplay",
+        "cycle",
+        "pause",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Hizmetler",
+          "en": "Services",
+          "ar": "خدماتنا"
+        },
+        "baslik": {
+          "tr": "Atölyede neler yapıyoruz",
+          "en": "What we do at the atelier",
+          "ar": "ماذا نفعل في المشغل"
+        },
+        "metin": {
+          "tr": "Tüm hizmetler randevuyla; süreler yaklaşıktır.",
+          "en": "All services by appointment; durations are approximate.",
+          "ar": "جميع الخدمات بموعد مسبق؛ المدد تقريبية."
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ikon": "favorite",
+          "etiket": {
+            "tr": "60 dk",
+            "en": "60 min",
+            "ar": "60 دقيقة"
+          },
+          "baslik": {
+            "tr": "Alyans tasarım seansı",
+            "en": "Wedding band design session",
+            "ar": "جلسة تصميم الدبل"
+          },
+          "metin": {
+            "tr": "İkiniz için tek telden iki alyans: profil, genişlik ve iç kazıma birlikte seçilir.",
+            "en": "Two bands from a single wire for the two of you: profile, width and inner engraving chosen together.",
+            "ar": "دبلتان من سلك واحد لكما: يُختار المقطع والعرض والنقش الداخلي معًا."
+          },
+          "url": "randevu"
+        },
+        {
+          "ikon": "diamond",
+          "etiket": {
+            "tr": "45 dk",
+            "en": "45 min",
+            "ar": "45 دقيقة"
+          },
+          "baslik": {
+            "tr": "Tektaş seçimi",
+            "en": "Solitaire selection",
+            "ar": "اختيار السوليتير"
+          },
+          "metin": {
+            "tr": "0,20–0,50 ct sertifikalı taşlar gün ışığında, sade montür önerisiyle.",
+            "en": "0.20–0.50 ct certified stones in daylight, with a minimal setting proposal.",
+            "ar": "أحجار معتمدة من 0.20 إلى 0.50 قيراط في ضوء النهار مع اقتراح ترصيع بسيط."
+          },
+          "url": "randevu"
+        },
+        {
+          "ikon": "straighten",
+          "etiket": {
+            "tr": "20 dk",
+            "en": "20 min",
+            "ar": "20 دقيقة"
+          },
+          "baslik": {
+            "tr": "Ölçü ve kazıma",
+            "en": "Sizing & engraving",
+            "ar": "المقاس والنقش"
+          },
+          "metin": {
+            "tr": "Ölçü halkasıyla parmak ölçüsü, el kazımasıyla tarih ya da isim.",
+            "en": "Finger size with gauges, a date or name hand-engraved.",
+            "ar": "قياس الإصبع بالحلقات ونقش تاريخ أو اسم يدويًا."
+          },
+          "url": "randevu"
+        },
+        {
+          "ikon": "spa",
+          "etiket": {
+            "tr": "15 dk",
+            "en": "15 min",
+            "ar": "15 دقيقة"
+          },
+          "baslik": {
+            "tr": "Yıllık temizlik ve kontrol",
+            "en": "Annual cleaning & check",
+            "ar": "تنظيف وفحص سنوي"
+          },
+          "metin": {
+            "tr": "Ultrasonik temizlik, tırnak kontrolü ve mat/parlak yenileme.",
+            "en": "Ultrasonic cleaning, prong check and matte or polished refinishing.",
+            "ar": "تنظيف بالموجات فوق الصوتية وفحص المخالب وتجديد اللمسة المطفأة أو اللامعة."
+          },
+          "url": "randevu"
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "ikon": "Material Symbols adı",
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "etiket": "dil sözlüğü (küçük üst etiket)",
+          "img": "görsel yolu (destekleyen yerleşimde)",
+          "url": "iç/dış bağlantı (kartın tamamı tıklanır)"
+        }
+      },
+      "id": "s5mmgi",
+      "path": "deger-nefes",
+      "local": "body",
+      "index": 17
+    },
+    {
+      "name": "Randevu Zaman Ekseni — günün saat cetvelinde süre bloğu",
+      "description": "Kart içinde üstte hizmet çipleri, tarih ve uzman; ortada günün açılış–kapanış aralığını orantılı çizen yatay saat cetveli: saat çizikleri, taralı mola bölgeleri ve konumu saatine göre hesaplanmış saat kutuları. Saat seçilince seçili hizmetin süresi kadar uzunlukta süre bloğu eksende belirir, «09:00 – 10:00» okuması yazılır; süre mola ya da kapanışa taşarsa blok uyarı desenine döner. Altta üç sütunlu bilgiler, not, KVKK ve gönder. Mobilde eksen yatay kayar. JS yokken saat kutuları normal radyo olarak seçilir. randevu-saat-izgara saatleri gün dilimi sütunlarına, randevu-ajanda dikey listeye dizer; bu modül saatleri gerçek zaman ölçeğinde (konum = saat, genişlik = süre) tek eksene yerleştirir, molaları taralı bölge olarak gösterir ve seçili hizmet süresini eksende blok olarak çizer (eksen parçası) — süre taşmasını görsel uyaran tek modül. Sunucusuz gönderim (formAction JSON POST › WhatsApp › .ics › mailto), kapalı gün denetimi, KVKK onayı. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Gönderim yolu yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "view_timeline",
+      "category": "randevu",
+      "subCategory": "time-axis",
+      "tags": [
+        "randevu",
+        "time-axis",
+        "timeline",
+        "duration",
+        "ruler",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Randevu",
+          "en": "Book a visit",
+          "ar": "احجز زيارة"
+        },
+        "baslik": {
+          "tr": "İki adımda atölye randevusu",
+          "en": "An atelier visit in two steps",
+          "ar": "زيارة المشغل بخطوتين"
+        },
+        "metin": {
+          "tr": "Önce hizmeti, sonra günü ve saati seçin; talebiniz WhatsApp ile atölyeye iletilir. Form demodur, veri saklanmaz.",
+          "en": "Choose the service first, then the day and time; your request goes to the atelier via WhatsApp. The form is a demo and stores no data.",
+          "ar": "اختر الخدمة أولًا ثم اليوم والساعة؛ يُرسل طلبك إلى المشغل عبر واتساب. النموذج تجريبي ولا يحفظ أي بيانات."
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "asimAd": {
+          "tr": "Adım",
+          "en": "Step",
+          "ar": "الخطوة"
+        },
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "whatsapp": "902125553636",
+        "email": "atolye@nuveatelier.example",
+        "phone": "+90 212 555 36 36",
+        "submit": "whatsapp",
+        "hours": {
+          "days": [
+            0,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "12:00",
+          "end": "20:00",
+          "slot": 30
+        },
+        "leadDays": 1,
+        "maxDays": 30,
+        "kvkk": {
+          "text": {
+            "tr": "Kişisel verilerimin randevu için işlenmesini kabul ediyorum (KVKK aydınlatma metni).",
+            "en": "I consent to my personal data being processed for the appointment (privacy notice).",
+            "ar": "أوافق على معالجة بياناتي الشخصية لغرض الموعد (إشعار الخصوصية)."
+          },
+          "href": "kisiselveriler"
+        }
+      },
+      "data": [
+        {
+          "ad": {
+            "tr": "Alyans tasarım seansı",
+            "en": "Wedding band design session",
+            "ar": "جلسة تصميم الدبل"
+          },
+          "sure": 60,
+          "ikon": "favorite",
+          "metin": {
+            "tr": "İkiniz için tek telden iki alyans: profil, genişlik ve iç kazıma birlikte seçilir.",
+            "en": "Two bands from a single wire for the two of you: profile, width and inner engraving chosen together.",
+            "ar": "دبلتان من سلك واحد لكما: يُختار المقطع والعرض والنقش الداخلي معًا."
+          }
+        },
+        {
+          "ad": {
+            "tr": "Tektaş seçimi",
+            "en": "Solitaire selection",
+            "ar": "اختيار السوليتير"
+          },
+          "sure": 45,
+          "ikon": "diamond",
+          "metin": {
+            "tr": "0,20–0,50 ct sertifikalı taşlar gün ışığında, sade montür önerisiyle.",
+            "en": "0.20–0.50 ct certified stones in daylight, with a minimal setting proposal.",
+            "ar": "أحجار معتمدة من 0.20 إلى 0.50 قيراط في ضوء النهار مع اقتراح ترصيع بسيط."
+          }
+        },
+        {
+          "ad": {
+            "tr": "Ölçü ve kazıma",
+            "en": "Sizing & engraving",
+            "ar": "المقاس والنقش"
+          },
+          "sure": 20,
+          "ikon": "straighten",
+          "metin": {
+            "tr": "Ölçü halkasıyla parmak ölçüsü, el kazımasıyla tarih ya da isim.",
+            "en": "Finger size with gauges, a date or name hand-engraved.",
+            "ar": "قياس الإصبع بالحلقات ونقش تاريخ أو اسم يدويًا."
+          }
+        },
+        {
+          "ad": {
+            "tr": "Yıllık temizlik ve kontrol",
+            "en": "Annual cleaning & check",
+            "ar": "تنظيف وفحص سنوي"
+          },
+          "sure": 15,
+          "ikon": "spa",
+          "metin": {
+            "tr": "Ultrasonik temizlik, tırnak kontrolü ve mat/parlak yenileme.",
+            "en": "Ultrasonic cleaning, prong check and matte or polished refinishing.",
+            "ar": "تنظيف بالموجات فوق الصوتية وفحص المخالب وتجديد اللمسة المطفأة أو اللامعة."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ad": "hizmet adı (dil sözlüğü, zorunlu) — eski `services[].name`",
+          "sure": "dakika — eski `duration`",
+          "fiyat": "sayı (sayfa diliyle biçimlenir) — eski `price`",
+          "ikon": "Material Symbols adı",
+          "metin": "kısa açıklama (dil sözlüğü)",
+          "img": "görsel (destekleyen yerleşimde)"
+        }
+      },
+      "id": "pyy9f3",
+      "path": "randevu-zaman-ekseni",
+      "local": "body",
+      "index": 18
+    },
+    {
+      "name": {
+        "tr": "Galeri — Hizalı Satırlar",
+        "en": "Gallery — Justified Rows",
+        "ar": "معرض — صفوف مضبوطة"
+      },
+      "description": "Hizalı (justified) satır galerisi: her satır aynı yükseklikte, görseller kendi en-boy oranlarıyla satırı tam doldurur (flex-grow = w/h). Tıklayınca yerel <dialog> lightbox: önceki/sonraki, sayaç, başlık, Esc ve ok tuşları, kapanınca odak geri döner. Görselsiz öğe nötr yer tutucu. Veri galeri-masonry ile aynı: data[] = [{img, thumb?, title{}, alt{}, w, h}].",
+      "path": "galeri-masonry-2",
+      "local": "body",
+      "category": "galeri",
+      "subCategory": "hizali-satir",
+      "version": "1.0.0",
+      "update": "2026-11-01",
+      "icon": "view_comfy",
+      "tags": [
+        "galeri",
+        "justified",
+        "lightbox",
+        "gallery",
+        "ar"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing + data[]"
+      },
+      "desing": {
+        "max": "1280px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
+        "radius": "6px",
+        "rowHeight": "240px",
+        "gap": "8px",
+        "onimage": "#ffffff",
+        "scrim": "rgba(0, 0, 0, 0.88)",
+        "title": {
+          "tr": "Galeri",
+          "en": "Gallery",
+          "ar": "المعرض"
+        },
+        "description": {
+          "tr": "Atölyeden ve seriden kareler. Görseller temsilîdir.",
+          "en": "Frames from the atelier and the series. Images are representative.",
+          "ar": "لقطات من المشغل والسلسلة. الصور تمثيلية."
+        },
+        "emptyText": {
+          "tr": "Görsel yok",
+          "en": "No images",
+          "ar": "لا توجد صور"
+        },
+        "dialogLabel": {
+          "tr": "Görsel görüntüleyici",
+          "en": "Image viewer",
+          "ar": "عارض الصور"
+        },
+        "closeLabel": {
+          "tr": "Kapat",
+          "en": "Close",
+          "ar": "إغلاق"
+        },
+        "prevLabel": {
+          "tr": "Önceki",
+          "en": "Previous",
+          "ar": "السابق"
+        },
+        "nextLabel": {
+          "tr": "Sonraki",
+          "en": "Next",
+          "ar": "التالي"
+        },
+        "openLabel": {
+          "tr": "Büyüt",
+          "en": "Enlarge",
+          "ar": "تكبير"
+        },
+        "counter": {
+          "tr": "{i} / {n}",
+          "en": "{i} / {n}",
+          "ar": "{i} من {n}"
+        }
+      },
+      "data": [
+        {
+          "alt": {
+            "tr": "Çizgi alyans",
+            "en": "Line wedding band",
+            "ar": "دبلة الخط"
+          },
+          "img": "kuyumcu-urun-yuzuk-2.webp",
+          "w": 1000,
+          "h": 1000,
+          "title": {
+            "tr": "Çizgi alyans",
+            "en": "Line wedding band",
+            "ar": "دبلة الخط"
+          }
+        },
+        {
+          "alt": {
+            "tr": "Damla küpe",
+            "en": "Drop earrings",
+            "ar": "أقراط متدلية"
+          },
+          "img": "kuyumcu-urun-kupe.webp",
+          "w": 800,
+          "h": 1000,
+          "title": {
+            "tr": "Damla küpe",
+            "en": "Drop earrings",
+            "ar": "أقراط متدلية"
+          }
+        },
+        {
+          "alt": {
+            "tr": "Tezgâhta",
+            "en": "At the bench",
+            "ar": "على طاولة العمل"
+          },
+          "img": "kuyumcu-atolye-el.webp",
+          "w": 1200,
+          "h": 800,
+          "title": {
+            "tr": "Tezgâhta",
+            "en": "At the bench",
+            "ar": "على طاولة العمل"
+          }
+        },
+        {
+          "alt": {
+            "tr": "İnce kolye",
+            "en": "Fine necklace",
+            "ar": "قلادة رفيعة"
+          },
+          "img": "kuyumcu-urun-kolye-1.webp",
+          "w": 1000,
+          "h": 1000,
+          "title": {
+            "tr": "İnce kolye",
+            "en": "Fine necklace",
+            "ar": "قلادة رفيعة"
+          }
+        },
+        {
+          "alt": {
+            "tr": "Ölçü halkaları",
+            "en": "Ring gauges",
+            "ar": "حلقات القياس"
+          },
+          "img": "kuyumcu-yuzuk-olcusu.webp",
+          "w": 1200,
+          "h": 800,
+          "title": {
+            "tr": "Ölçü halkaları",
+            "en": "Ring gauges",
+            "ar": "حلقات القياس"
+          }
+        },
+        {
+          "alt": {
+            "tr": "Tektaş",
+            "en": "Solitaire",
+            "ar": "سوليتير"
+          },
+          "img": "kuyumcu-urun-yuzuk-1.webp",
+          "w": 800,
+          "h": 1000,
+          "title": {
+            "tr": "Tektaş",
+            "en": "Solitaire",
+            "ar": "سوليتير"
+          }
+        }
+      ],
+      "id": "gh4h64",
+      "index": 19
+    },
+    {
+      "name": "İletişim Randevu Hattı — EKG çizgili iki dev arama / WhatsApp hattı, triyaj kutuları",
+      "description": "Ortalı başlığın altında iki dev hat kartı: telefon (vurgu zeminli) ve WhatsApp (çerçeveli); her kartta ikon karosu, eylem adı, iri numara ve kartın dibinde soldan sağa taranan EKG (kalp ritmi) çizgisi. Altında üst renk çubuklu triyaj kutuları: adres (yol tarifi), çalışma saatleri (saat aralıkları RTL'de ters dönmez), e-posta ve data satırları. iletisim-buyuk-dugmeler eylemleri eşit dev düğme ızgarası yapar, iletisim-telefon-odak tek numara manşetidir; bu modül RANDEVU HATTI: yalnız tel + WhatsApp öne alınır, clip-path polygon EKG çizgisinin içinde background-position ile taranan ışık (hover'da hızlanır), bilgi kanalları border-block-start renk çubuklu triyaj kutuları; saat aralıkları <bdi dir=ltr>. Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "monitor_heart",
+      "category": "contact",
+      "subCategory": "appointment-lines",
+      "tags": [
+        "contact",
+        "call",
+        "whatsapp",
+        "appointment",
+        "ekg",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "İletişim",
+          "en": "Contact",
+          "ar": "اتصل بنا"
+        },
+        "baslik": {
+          "tr": "Karaköy'deki atölye",
+          "en": "The atelier in Karakoy",
+          "ar": "المشغل في كاراكوي"
+        },
+        "metin": {
+          "tr": "Atölye kapısı randevuyla açılır; tezgâhı ve ölçü masasını birlikte kullanırız. Adres ve numaralar kurgusaldır.",
+          "en": "The atelier door opens by appointment; we share the bench and the sizing table with you. Address and numbers are fictional.",
+          "ar": "يُفتح باب المشغل بموعد مسبق؛ نتشارك معك طاولة العمل وطاولة القياس. العنوان والأرقام افتراضية."
+        },
+        "adres": {
+          "tr": "Kemankeş Caddesi No: 17, Karaköy, Beyoğlu / İstanbul (kurgusal adres)",
+          "en": "17 Kemankes Street, Karakoy, Beyoglu / Istanbul (fictional address)",
+          "ar": "شارع كمانكش رقم 17، كاراكوي، بيوغلو / إسطنبول (عنوان افتراضي)"
+        },
+        "telefon": "+90 212 555 36 36",
+        "eposta": "atolye@nuveatelier.example",
+        "whatsapp": "+90 212 555 36 36",
+        "saat": {
+          "tr": "Çarşamba–Pazar 12:00 – 20:00 · randevuyla",
+          "en": "Wed–Sun 12:00 – 20:00 · by appointment",
+          "ar": "الأربعاء–الأحد 12:00 – 20:00 · بموعد مسبق"
+        },
+        "haritaUrl": "",
+        "haritaGomme": "",
+        "waMesaj": {
+          "tr": "Merhaba, Nüve Atelier'de randevu almak istiyorum.",
+          "en": "Hello, I would like to book a visit at Nüve Atelier.",
+          "ar": "مرحبًا، أودّ حجز موعد في Nüve Atelier."
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ikon": "location_on",
+          "baslik": {
+            "tr": "Atölye",
+            "en": "Atelier",
+            "ar": "المشغل"
+          },
+          "deger": {
+            "tr": "Kemankeş Caddesi No: 17, Karaköy, Beyoğlu / İstanbul (kurgusal adres)",
+            "en": "17 Kemankes Street, Karakoy, Beyoglu / Istanbul (fictional address)",
+            "ar": "شارع كمانكش رقم 17، كاراكوي، بيوغلو / إسطنبول (عنوان افتراضي)"
+          }
+        },
+        {
+          "ikon": "call",
+          "baslik": {
+            "tr": "Telefon",
+            "en": "Phone",
+            "ar": "الهاتف"
+          },
+          "deger": "+90 212 555 36 36"
+        },
+        {
+          "ikon": "mail",
+          "baslik": {
+            "tr": "E-posta",
+            "en": "Email",
+            "ar": "البريد الإلكتروني"
+          },
+          "deger": "atolye@nuveatelier.example"
+        },
+        {
+          "ikon": "schedule",
+          "baslik": {
+            "tr": "Saatler",
+            "en": "Hours",
+            "ar": "المواعيد"
+          },
+          "deger": {
+            "tr": "Çarşamba–Pazar 12:00 – 20:00 · randevuyla",
+            "en": "Wed–Sun 12:00 – 20:00 · by appointment",
+            "ar": "الأربعاء–الأحد 12:00 – 20:00 · بموعد مسبق"
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
+          "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
+          "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
+          "baslik": "dil sözlüğü (kanal etiketi)"
+        }
+      },
+      "id": "8xuvi7",
+      "path": "iletisim-randevu-hat",
+      "local": "body",
+      "index": 20
+    },
+    {
+      "name": "Alt Işık Masası — negatoskopta klipsli filmler gibi parlayan bilgi tabakaları",
+      "description": "Koyu zeminde çerçeveli bir negatoskop (ışıklı film okuma panosu): parlayan panelin üzerine üst ortasından klipsle tutturulmuş, hafif eğik koyu film tabakaları (geniş marka filmi: logo, tanıtım, düğme, sosyal · sayfalar · bağlantılar · etiketli iletişim · saatler); film üzerine gelince düzleşir ve bir tarama ışığı yukarıdan aşağı geçer. Panonun alt kumanda şeridinde nabız atan durum ışığı, dil, başa dön; en altta telif ve yasal. Işık arkadan gelir: açık renkli parlayan pano üstünde koyu yarı saydam filmler (ters zeminin renk çifti filmde korunur → ortak parça renkleri okunur kalır), tarama çizgisi yalnız hover'da oynar; tıbbi görüntüleme ve klinikler için. Sayfalar site sayfalarından, iletişim desing → site ayarı, sosyal wmSocialBar, dil seçici {{langbar}}. Metinler dil sözlüğü / lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "version": "1.0.0",
+      "icon": "radiology",
+      "category": "footer",
+      "subCategory": "lightbox-viewer",
+      "tags": [
+        "footer",
+        "lightbox",
+        "x-ray",
+        "medical",
+        "films",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(48px, 6vw, 80px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "hakkinda": {
+          "tr": "Nüve Atelier: Karaköy'de geri dönüştürülmüş altından minimal çizgide el yapımı alyans, tektaş ve küpe. Demo site: atölye, seri ve ürünler kurgusaldır; görseller temsilîdir.",
+          "en": "Nuve Atelier: handmade wedding bands, solitaires and earrings in a minimal line from recycled gold in Karakoy. Demo site: the atelier, series and products are fictional; images are representative.",
+          "ar": "Nüve Atelier: دبل وسوليتير وأقراط مصنوعة يدويًا بخط بسيط من ذهب معاد تدويره في كاراكوي. موقع تجريبي: المشغل والسلسلة والمنتجات افتراضية، والصور تمثيلية."
+        },
+        "tel": "+90 212 555 36 36",
+        "eposta": "atolye@nuveatelier.example",
+        "adres": {
+          "tr": "Kemankeş Caddesi No: 17, Karaköy, Beyoğlu / İstanbul (kurgusal adres)",
+          "en": "17 Kemankes Street, Karakoy, Beyoglu / Istanbul (fictional address)",
+          "ar": "شارع كمانكش رقم 17، كاراكوي، بيوغلو / إسطنبول (عنوان افتراضي)"
+        },
+        "cta_ad": {
+          "tr": "Randevu",
+          "en": "Book a visit",
+          "ar": "احجز زيارة"
+        },
+        "cta_url": "randevu",
+        "rightsText": "",
+        "bg": "var(--mx-site-text, #111318)",
+        "text": "var(--mx-site-bg, #ffffff)",
+        "muted": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 78%, var(--mx-site-text, #111318))",
+        "kartBg": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 7%, transparent)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 18%, transparent)",
+        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 45%, var(--mx-site-bg, #ffffff))",
+        "accentText": "var(--mx-site-text, #111318)",
+        "vurguBg": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "vurguText": "var(--mx-site-text, #111318)",
+        "logoH": "40px",
+        "bgcolor": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-bg, #ffffff)",
+        "services": [
+          {
+            "name": {
+              "tr": "Seriler",
+              "en": "Series",
+              "ar": "السلاسل"
+            },
+            "href": "koleksiyonlar"
+          },
+          {
+            "name": {
+              "tr": "Hizmetler",
+              "en": "Services",
+              "ar": "خدماتنا"
+            },
+            "href": "hizmetler"
+          },
+          {
+            "name": {
+              "tr": "Galeri",
+              "en": "Gallery",
+              "ar": "المعرض"
+            },
+            "href": "galeri"
+          },
+          {
+            "name": {
+              "tr": "Randevu",
+              "en": "Book a Visit",
+              "ar": "احجز زيارة"
+            },
+            "href": "randevu"
+          }
+        ],
+        "hours": [
+          {
+            "days": {
+              "tr": "Çarşamba – Pazar",
+              "en": "Wednesday – Sunday",
+              "ar": "الأربعاء – الأحد"
+            },
+            "time": "12:00 – 20:00"
+          },
+          {
+            "days": {
+              "tr": "Pazartesi – Salı",
+              "en": "Monday – Tuesday",
+              "ar": "الاثنين – الثلاثاء"
+            },
+            "time": {
+              "tr": "Kapalı",
+              "en": "Closed",
+              "ar": "مغلق"
+            }
+          }
+        ],
+        "legal": [
+          {
+            "text": {
+              "tr": "KVKK aydınlatma",
+              "en": "Privacy notice (KVKK)",
+              "ar": "إشعار حماية البيانات"
+            },
+            "href": "kisiselveriler"
+          },
+          {
+            "text": {
+              "tr": "Gizlilik",
+              "en": "Privacy policy",
+              "ar": "سياسة الخصوصية"
+            },
+            "href": "gizlilikpolitikasi"
+          },
+          {
+            "text": {
+              "tr": "Yasal uyarı",
+              "en": "Legal notice",
+              "ar": "إشعار قانوني"
+            },
+            "href": "yasaluyari"
+          }
+        ]
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "hakkinda": "kısa tanıtım (dil sözlüğü; yoksa setting.description)",
+          "tel": "telefon (yoksa setting.phone)",
+          "eposta": "e-posta (yoksa setting.email)",
+          "adres": "adres (dil sözlüğü; yoksa setting.address)",
+          "services": "bağlantı listesi [{ name, href }] (footer-10)",
+          "hours": "çalışma saatleri [{ days, time }]",
+          "legal": "yasal bağlantılar [{ text, href }]",
+          "social": "sosyal hesaplar [{ ad, url }] (yoksa site ayarı)",
+          "rightsText": "telif satırı (yoksa @all-rights@)",
+          "nlTitle": "bülten başlığı (bülten formu yalnız başlık/metin + alıcı e-posta varken)"
+        }
+      },
+      "id": "yittcf",
+      "path": "alt-isik-masa",
+      "local": "footer",
+      "index": 21
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": {
+    "tr": "Atölye",
+    "en": "Atelier",
+    "ar": "المشغل"
+  },
+  "status": "play",
+  "category": "",
+  "id": "hakkimizda",
+  "url": "",
+  "path": "hakkimizda",
+  "index": 0,
+  "icon": "architecture",
+  "desing": {
+    "header": [],
+    "body": [
+      "9xsc0s",
+      "a905ni"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Nüve Atelier: Karaköy'de geri dönüştürülmüş altınla minimal el yapımı mücevher atölyesi ve «Çizgi» serisinin hikâyesi (kurgusal).",
+    "en": "Nuve Atelier: a minimal handmade jewellery atelier using recycled gold in Karakoy, and the story of the Line series (fictional).",
+    "ar": "Nüve Atelier: مشغل مجوهرات يدوية بسيطة من ذهب معاد تدويره في كاراكوي وقصة سلسلة الخط (افتراضي)."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "Atölye",
+    "en": "Atelier",
+    "ar": "المشغل"
+  },
+  "keyword": {
+    "tr": "el yapımı alyans, Karaköy kuyumcu, minimal mücevher",
+    "en": "handmade wedding band, Karakoy jeweller, minimal jewellery",
+    "ar": "دبلة يدوية، صائغ كاراكوي، مجوهرات بسيطة"
+  },
+  "text": {},
+  "update": "2026-12-03T21:50:59.519Z",
+  "date": "2026-10-30"
+}

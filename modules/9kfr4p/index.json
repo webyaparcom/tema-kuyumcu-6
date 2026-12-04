@@ -1,0 +1,56 @@
+{
+  "name": {
+    "tr": "Sade Menü — Bölünmüş",
+    "en": "Simple Menu — Split",
+    "ar": "قائمة بسيطة — مقسّمة"
+  },
+  "description": "Tek satır bölünmüş menü: logo tam ortada, sayfa bağlantıları iki yana eşit bölünür (ilk yarı başta, ikinci yarı sonda); bağlantılar büyük harfli, hover'da vurgu rengi. Mobilde tam ekran örtü menü (role=dialog, aria-modal, odak tuzağı, Esc, odak geri dönüşü) — büyük bağlantılar ve dil seçici. Sayfalar menu-10 ile aynı kaynaktan.",
+  "path": "menu-sade-3",
+  "local": "header",
+  "category": "menu",
+  "subCategory": "bolunmus",
+  "version": "1.0.0",
+  "update": "2026-11-01",
+  "icon": "menu",
+  "tags": [
+    "menu",
+    "sade",
+    "header",
+    "navigation",
+    "ar"
+  ],
+  "veri": {
+    "statik": true,
+    "dinamik": true,
+    "kaynak": "webmakerdata.pagesetting (modulestatus.page) → sayfa satırları + data[] ek bağlantılar"
+  },
+  "desing": {
+    "max": "1200px",
+    "bgcolor": "var(--mx-site-bg, #ffffff)",
+    "textcolor": "var(--mx-site-text, #1b1b1b)",
+    "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+    "surface": "var(--mx-site-surface, #f6f6f4)",
+    "accent": "var(--mx-site-primary, #2563eb)",
+    "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+    "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
+    "logo_h": "48px",
+    "showlang": true,
+    "sticky": true,
+    "menuLabel": {
+      "tr": "Ana menü",
+      "en": "Main menu",
+      "ar": "القائمة الرئيسية"
+    },
+    "openLabel": {
+      "tr": "Menüyü aç",
+      "en": "Open menu",
+      "ar": "فتح القائمة"
+    },
+    "closeLabel": {
+      "tr": "Menüyü kapat",
+      "en": "Close menu",
+      "ar": "إغلاق القائمة"
+    }
+  },
+  "data": []
+}

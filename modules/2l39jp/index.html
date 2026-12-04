@@ -1,0 +1,75 @@
+<section class="modulex-kv" id="modulex-kv-{{id}}" aria-labelledby="modulex-kv-{{id}}-t">
+  <div class="modulex-kv-wrap">
+    <h2 class="modulex-kv-title" id="modulex-kv-{{id}}-t">{{title}}</h2>
+    <p class="modulex-kv-desc">{{description}}</p>
+    {{kvSample}}
+    <div class="modulex-kv-bar">
+      <div class="modulex-kv-chips" role="group" aria-label="{{filterLabel}}">{{kvChips}}</div>
+      <p class="modulex-kv-count" data-kv-count data-fmt="{{kvCountFmt}}" aria-live="polite">{{kvCountText}}</p>
+    </div>
+    <ul class="modulex-kv-grid">{{kvCards}}</ul>
+    <p class="modulex-kv-empty" data-kv-empty hidden>{{emptyText}}</p>
+  </div>
+</section>
+
+<style>
+  .modulex-kv { --kv-bg: var(--mx-site-bg, #ffffff); --kv-text: var(--mx-site-text, #1b1b1b); --kv-surface: var(--mx-site-surface, #f6f6f4); --kv-surface2: var(--mx-site-surface-2, #ececea); --kv-accent: var(--mx-site-primary, #2563eb); --kv-on-accent: var(--mx-site-primary-contrast, #ffffff); --kv-border: color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent); --kv-muted: color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff)); box-sizing: border-box; width: 100%; padding: 56px 20px; background: var(--kv-bg); color: var(--kv-text); }
+  .modulex-kv *, .modulex-kv *::before, .modulex-kv *::after { box-sizing: border-box; }
+  .modulex-kv-wrap { max-width: --max--; margin: 0 auto; }
+  .modulex-kv-title { margin: 0 0 8px; font-size: clamp(26px, 3.2vw, 36px); font-weight: 800; line-height: 1.2; color: var(--kv-text); }
+  .modulex-kv-desc { margin: 0 0 20px; max-width: 70ch; line-height: 1.7; color: var(--kv-muted); }
+  .modulex-kv-sample { margin: 0 0 16px; padding: 8px 12px; border-inline-start: 4px solid var(--kv-accent); background: var(--kv-surface); color: var(--kv-text); font-size: 14px; }
+  .modulex-kv-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+  .modulex-kv-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .modulex-kv-chip { min-height: 44px; padding: 8px 16px; border: 1px solid var(--kv-border); border-radius: 999px; background: var(--kv-bg); color: var(--kv-text); font: inherit; font-weight: 600; cursor: pointer; }
+  .modulex-kv-chip[aria-pressed="true"] { background: var(--kv-accent); color: var(--kv-on-accent); border-color: var(--kv-accent); }
+  .modulex-kv-count { margin: 0; color: var(--kv-muted); font-size: 14px; }
+  .modulex-kv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+  .modulex-kv-card article { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--kv-border); border-radius: 16px; overflow: hidden; background: var(--kv-surface); color: var(--kv-text); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+  .modulex-kv-card article:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1); }
+  .modulex-kv-media { aspect-ratio: 1 / 1; background: var(--kv-surface2); }
+  .modulex-kv-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .modulex-kv-ph { display: flex; width: 100%; height: 100%; align-items: center; justify-content: center; color: var(--kv-muted); }
+  .modulex-kv-ph .material-symbols-outlined { font-size: 56px; }
+  .modulex-kv-body { display: flex; flex-direction: column; gap: 8px; flex: 1; padding: 16px; }
+  .modulex-kv-cat { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--kv-muted); }
+  .modulex-kv-name { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.3; color: var(--kv-text); }
+  .modulex-kv-spec { display: grid; gap: 4px; margin: 4px 0 0; font-size: 14px; }
+  .modulex-kv-spec div { display: flex; justify-content: space-between; gap: 12px; padding-block: 4px; border-bottom: 1px dashed var(--kv-border); }
+  .modulex-kv-spec dt { color: var(--kv-muted); }
+  .modulex-kv-spec dd { margin: 0; font-weight: 600; text-align: end; }
+  .modulex-kv-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px; }
+  .modulex-kv-link, .modulex-kv-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; }
+  .modulex-kv-cta { background: var(--kv-accent); color: var(--kv-on-accent); }
+  .modulex-kv-link { border: 1px solid var(--kv-border); color: var(--kv-text); background: var(--kv-bg); }
+  .modulex-kv-sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .modulex-kv-empty { margin: 16px 0 0; padding: 14px; border: 1px dashed var(--kv-border); border-radius: 12px; }
+  .modulex-kv :is(button, a):focus-visible { outline: 2px solid var(--kv-accent); outline-offset: 2px; }
+  @media (max-width: 640px) { .modulex-kv { padding: 40px 14px; } .modulex-kv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .modulex-kv-body { padding: 12px; } }
+  @media (prefers-reduced-motion: reduce) { .modulex-kv *, .modulex-kv { animation: none !important; transition: none !important; } .modulex-kv-card article:hover { transform: none; } }
+</style>
+
+<script>
+(function () {
+  var kok = document.getElementById("modulex-kv-{{id}}");
+  if (!kok) { return; }
+  var cipler = kok.querySelectorAll("[data-kv-cat]");
+  var kartlar = kok.querySelectorAll("[data-kv-item]");
+  var sayac = kok.querySelector("[data-kv-count]");
+  var bos = kok.querySelector("[data-kv-empty]");
+  for (var i = 0; i < cipler.length; i++) {
+    cipler[i].addEventListener("click", function () {
+      var k = this.getAttribute("data-kv-cat") || "";
+      for (var j = 0; j < cipler.length; j++) { cipler[j].setAttribute("aria-pressed", cipler[j] === this ? "true" : "false"); }
+      var n = 0;
+      for (var m = 0; m < kartlar.length; m++) {
+        var g = k === "" || kartlar[m].getAttribute("data-kv-item") === k;
+        kartlar[m].hidden = !g;
+        if (g) { n++; }
+      }
+      if (sayac) { sayac.textContent = String(sayac.getAttribute("data-fmt") || "").replace(/\{n\}/g, String(n)); }
+      if (bos) { bos.hidden = n !== 0; }
+    });
+  }
+})();
+</script>

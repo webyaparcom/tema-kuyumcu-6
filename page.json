@@ -1,0 +1,162 @@
+{
+  "data": [
+    {
+      "name": {
+        "tr": "Atölye",
+        "en": "Atelier",
+        "ar": "المشغل"
+      },
+      "status": "play",
+      "id": "hakkimizda",
+      "path": "hakkimizda",
+      "category": "",
+      "url": "",
+      "index": 0,
+      "icon": "architecture",
+      "desing": {
+        "header": [],
+        "body": [
+          "9xsc0s",
+          "a905ni"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Nüve Atelier: Karaköy'de geri dönüştürülmüş altınla minimal el yapımı mücevher atölyesi ve «Çizgi» serisinin hikâyesi (kurgusal).",
+        "en": "Nuve Atelier: a minimal handmade jewellery atelier using recycled gold in Karakoy, and the story of the Line series (fictional).",
+        "ar": "Nüve Atelier: مشغل مجوهرات يدوية بسيطة من ذهب معاد تدويره في كاراكوي وقصة سلسلة الخط (افتراضي)."
+      }
+    },
+    {
+      "id": "na3sy2rrm2",
+      "name": {
+        "tr": "Seriler",
+        "en": "Series",
+        "ar": "السلاسل"
+      },
+      "description": {
+        "tr": "Alyans çifti, tektaş, 18 ayar küpe, 14 ayar kolye ve 925 gümüş: ayar, gram, taş ve işçilik bilgisiyle.",
+        "en": "Wedding band pair, solitaire, 18K earrings, 14K necklace and 925 silver with karat, weight, stone and labour details.",
+        "ar": "زوج الدبل والسوليتير وأقراط عيار 18 وقلادة عيار 14 وفضة 925 مع العيار والوزن والحجر والمصنعية."
+      },
+      "path": "koleksiyonlar",
+      "icon": "radio_button_unchecked",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "2l39jp",
+          "9xsc0s"
+        ],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
+      "id": "zajtzm4its",
+      "name": {
+        "tr": "Hizmetler",
+        "en": "Services",
+        "ar": "خدماتنا"
+      },
+      "description": {
+        "tr": "Alyans tasarım seansı, tektaş seçimi, ölçü ve kazıma, yıllık temizlik ve kontrol.",
+        "en": "Wedding band design session, solitaire selection, sizing and engraving, annual cleaning and check.",
+        "ar": "جلسة تصميم الدبل واختيار السوليتير والمقاس والنقش والتنظيف والفحص السنوي."
+      },
+      "path": "hizmetler",
+      "icon": "handyman",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "s5mmgi",
+          "pyy9f3"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "id": "v4xp1qahm2",
+      "name": {
+        "tr": "Galeri",
+        "en": "Gallery",
+        "ar": "المعرض"
+      },
+      "description": {
+        "tr": "Atölye ve seri görselleri (temsilî).",
+        "en": "Atelier and series images (representative).",
+        "ar": "صور المشغل والسلسلة (تمثيلية)."
+      },
+      "path": "galeri",
+      "icon": "photo_library",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "gh4h64"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "id": "9mdfytqell",
+      "name": {
+        "tr": "Randevu",
+        "en": "Book a Visit",
+        "ar": "احجز زيارة"
+      },
+      "description": {
+        "tr": "Karaköy atölyesi için iki adımlı randevu formu: hizmet, gün ve saat; WhatsApp ile teyit.",
+        "en": "Two-step booking form for the Karakoy atelier: service, day and time; confirmed via WhatsApp.",
+        "ar": "نموذج حجز بخطوتين لمشغل كاراكوي: الخدمة واليوم والساعة؛ مع تأكيد عبر واتساب."
+      },
+      "path": "randevu",
+      "icon": "event",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "pyy9f3"
+        ],
+        "footer": []
+      },
+      "index": 4
+    },
+    {
+      "name": {
+        "tr": "İletişim",
+        "en": "Contact",
+        "ar": "اتصل بنا"
+      },
+      "status": "play",
+      "id": "iletisim",
+      "path": "iletisim",
+      "category": "",
+      "url": "",
+      "index": 5,
+      "icon": "call",
+      "desing": {
+        "header": [],
+        "body": [
+          "8xuvi7"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Karaköy atölyesinin adresi, telefonu ve çalışma saatleri.",
+        "en": "Address, phone and opening hours of the Karakoy atelier.",
+        "ar": "عنوان مشغل كاراكوي وهاتفه وساعات العمل."
+      }
+    }
+  ],
+  "desc": []
+}

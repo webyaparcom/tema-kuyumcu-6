@@ -1,0 +1,46 @@
+{
+  "name": {
+    "tr": "İletişim",
+    "en": "Contact",
+    "ar": "اتصل بنا"
+  },
+  "status": "play",
+  "category": "",
+  "id": "iletisim",
+  "url": "",
+  "path": "iletisim",
+  "index": 5,
+  "icon": "call",
+  "desing": {
+    "header": [],
+    "body": [
+      "8xuvi7"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Karaköy atölyesinin adresi, telefonu ve çalışma saatleri.",
+    "en": "Address, phone and opening hours of the Karakoy atelier.",
+    "ar": "عنوان مشغل كاراكوي وهاتفه وساعات العمل."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "İletişim",
+    "en": "Contact",
+    "ar": "اتصل بنا"
+  },
+  "keyword": {
+    "tr": "iletişim, Karaköy kuyumcu, atölye",
+    "en": "contact, Karakoy jeweller, atelier",
+    "ar": "اتصال، صائغ كاراكوي، مشغل"
+  },
+  "text": {},
+  "update": "2026-12-03T21:50:59.538Z",
+  "date": "2026-10-30"
+}
