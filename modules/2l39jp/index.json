@@ -1,7 +1,7 @@
 {
   "name": "Kuyum Koleksiyon Vitrini",
   "description": "Kuyumcu koleksiyon vitrini: ürün kartında görsel, ad, koleksiyon/kategori, ayar, gram, taş bilgisi ve işçilik notu ayrı satırlarda (dl) verilir; fiyat GÖSTERİLMEZ — «Fiyat için danışın» bağlantısı (altın fiyatı anlık değiştiği için). Kategori çipleri (aria-pressed) ile istemci süzgeci; JS kapalıyken tüm kartlar görünür. Görsel yoksa simge yer tutucu. Veri desing.cats[] + data.items[{name,cat,ayar,gram,tas,iscilik,img,url}].",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "icon": "diamond",
   "category": "page-list",
   "tags": ["kuyumcu", "koleksiyon", "mücevher", "ayar", "gram", "vitrin"],

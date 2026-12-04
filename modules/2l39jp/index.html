@@ -7,7 +7,7 @@
       <div class="modulex-kv-chips" role="group" aria-label="{{filterLabel}}">{{kvChips}}</div>
       <p class="modulex-kv-count" data-kv-count data-fmt="{{kvCountFmt}}" aria-live="polite">{{kvCountText}}</p>
     </div>
-    <ul class="modulex-kv-grid">{{kvCards}}</ul>
+    <ul class="modulex-kv-grid" data-kv-grid style="{{kvGridStyle}}">{{kvCards}}</ul>
     <p class="modulex-kv-empty" data-kv-empty hidden>{{emptyText}}</p>
   </div>
 </section>
@@ -24,7 +24,11 @@
   .modulex-kv-chip { min-height: 44px; padding: 8px 16px; border: 1px solid var(--kv-border); border-radius: 999px; background: var(--kv-bg); color: var(--kv-text); font: inherit; font-weight: 600; cursor: pointer; }
   .modulex-kv-chip[aria-pressed="true"] { background: var(--kv-accent); color: var(--kv-on-accent); border-color: var(--kv-accent); }
   .modulex-kv-count { margin: 0; color: var(--kv-muted); font-size: 14px; }
-  .modulex-kv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+  /* Dengeli ızgara: sütun sayısı kart sayısına göre seçilir (tek kart alta düşmez: 5 → 3+2, 6 → 4+2), eksik satır ortalanır. */
+  .modulex-kv-grid { --kv-gap: 20px; --kv-cols: var(--kv-c4, 4); display: flex; flex-wrap: wrap; justify-content: center; gap: var(--kv-gap); margin: 0; padding: 0; list-style: none; }
+  .modulex-kv-card { flex: 0 0 calc((100% - (var(--kv-cols) - 1) * var(--kv-gap)) / var(--kv-cols)); min-width: 0; }
+  .modulex-kv-card[hidden] { display: none; }
+  @media (max-width: 1024px) { .modulex-kv-grid { --kv-cols: var(--kv-c3, 3); } }
   .modulex-kv-card article { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--kv-border); border-radius: 16px; overflow: hidden; background: var(--kv-surface); color: var(--kv-text); transition: transform 0.25s ease, box-shadow 0.25s ease; }
   .modulex-kv-card article:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1); }
   .modulex-kv-media { aspect-ratio: 1 / 1; background: var(--kv-surface2); }
@@ -45,7 +49,7 @@
   .modulex-kv-sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .modulex-kv-empty { margin: 16px 0 0; padding: 14px; border: 1px dashed var(--kv-border); border-radius: 12px; }
   .modulex-kv :is(button, a):focus-visible { outline: 2px solid var(--kv-accent); outline-offset: 2px; }
-  @media (max-width: 640px) { .modulex-kv { padding: 40px 14px; } .modulex-kv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .modulex-kv-body { padding: 12px; } }
+  @media (max-width: 640px) { .modulex-kv { padding: 40px 14px; } .modulex-kv-grid { --kv-gap: 12px; --kv-cols: var(--kv-c2, 2); } .modulex-kv-body { padding: 12px; } }
   @media (prefers-reduced-motion: reduce) { .modulex-kv *, .modulex-kv { animation: none !important; transition: none !important; } .modulex-kv-card article:hover { transform: none; } }
 </style>
 
@@ -57,6 +61,9 @@
   var kartlar = kok.querySelectorAll("[data-kv-item]");
   var sayac = kok.querySelector("[data-kv-count]");
   var bos = kok.querySelector("[data-kv-empty]");
+  var izgara = kok.querySelector("[data-kv-grid]");
+  function sutun(n, en) { if (n <= en) { return en; } for (var c = en; c >= Math.max(2, en - 1); c--) { if (n % c !== 1) { return c; } } return en; }
+  function dengele(n) { if (!izgara) { return; } izgara.style.setProperty("--kv-c4", String(sutun(n, 4))); izgara.style.setProperty("--kv-c3", String(sutun(n, 3))); izgara.style.setProperty("--kv-c2", String(sutun(n, 2))); }
   for (var i = 0; i < cipler.length; i++) {
     cipler[i].addEventListener("click", function () {
       var k = this.getAttribute("data-kv-cat") || "";
@@ -69,6 +76,7 @@
       }
       if (sayac) { sayac.textContent = String(sayac.getAttribute("data-fmt") || "").replace(/\{n\}/g, String(n)); }
       if (bos) { bos.hidden = n !== 0; }
+      dengele(n);
     });
   }
 })();

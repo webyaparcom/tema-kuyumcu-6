@@ -73,9 +73,18 @@ for (var i = 0; i < kvItems.length; i++) {
   kvCards += "</div></div></article></li>";
 }
 
+/* Dengeli ızgara: en çok `en` sütun; son satırda tek kart kalacaksa bir sütun azaltılır (5 → 3+2, 9 → 3+3+3);
+   kart sayısı sütundan azsa kart genişliği korunur (ortalanır). İstemci süzgeci aynı kuralı uygular. */
+function kvSutun(n, en) {
+  if (n <= en) { return en; }
+  for (var c = en; c >= Math.max(2, en - 1); c--) { if (n % c !== 1) { return c; } }
+  return en;
+}
+var kvGridStyle = "--kv-c4:" + kvSutun(kvCount, 4) + ";--kv-c3:" + kvSutun(kvCount, 3) + ";--kv-c2:" + kvSutun(kvCount, 2);
 var kvCountFmt = kvP(kvD.countFmt);
 kvSet("kvChips", kvChips);
 kvSet("kvCards", kvCards);
+kvSet("kvGridStyle", kvGridStyle);
 kvSet("kvSample", kvData.ornek === true ? '<p class="modulex-kv-sample" role="note">' + kvT(kvD.sampleNote) + "</p>" : "");
 kvSet("kvCountText", kvEsc(kvCountFmt.replace(/\{n\}/g, String(kvCount))));
 kvSet("kvCountFmt", kvEsc(kvCountFmt));
