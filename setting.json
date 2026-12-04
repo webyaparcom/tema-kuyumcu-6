@@ -2,9 +2,9 @@
   "order": false,
   "user": false,
   "description": {
-    "tr": "Nüve Atelier: İstanbul Karaköy'de geri dönüştürülmüş altından minimal çizgide el yapımı alyans, tektaş ve küpe; atölye randevuyla. Demo site, içerik kurgusaldır.",
-    "en": "Nuve Atelier: handmade wedding bands, solitaires and earrings in a minimal line from recycled gold in Karakoy, Istanbul; atelier by appointment. Demo site, fictional content.",
-    "ar": "Nüve Atelier: دبل وسوليتير وأقراط مصنوعة يدويًا بخط بسيط من ذهب معاد تدويره في كاراكوي بإسطنبول؛ المشغل بموعد مسبق. موقع تجريبي ومحتوى افتراضي."
+    "tr": "Cevdet Mücevherat: İstanbul Karaköy'de geri dönüştürülmüş altından minimal çizgide el yapımı alyans, tektaş ve küpe; atölye randevuyla. Demo site, içerik kurgusaldır.",
+    "en": "Cevdet Mücevherat: handmade wedding bands, solitaires and earrings in a minimal line from recycled gold in Karakoy, Istanbul; atelier by appointment. Demo site, fictional content.",
+    "ar": "Cevdet Mücevherat: دبل وسوليتير وأقراط مصنوعة يدويًا بخط بسيط من ذهب معاد تدويره في كاراكوي بإسطنبول؛ المشغل بموعد مسبق. موقع تجريبي ومحتوى افتراضي."
   },
   "keyword": {
     "tr": "el yapımı alyans, minimal mücevher, Karaköy kuyumcu, tektaş, kuyumcu randevu",
@@ -12,7 +12,7 @@
     "ar": "دبلة يدوية، مجوهرات بسيطة، صائغ كاراكوي، سوليتير، موعد صائغ"
   },
   "category": "Kurumsal",
-  "name": "Nüve Atelier",
+  "name": "Cevdet Mücevherat",
   "domain": "kuyumcu-6.webyapar.com",
   "langs": {
     "tr": true,
